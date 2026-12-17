@@ -1,0 +1,234 @@
+[
+  {
+    "id": "myanmar-map",
+    "image": "myanmar.jpg",
+    "my": {
+      "title": "မြန်မာနိုင်ငံမြေပုံ",
+      "description": "မြန်မာတစ်နိုင်ငံလုံးရှိ မြို့များ၊ ကားလမ်း၊ ရထားလမ်း၊ အာဆီယံလမ်းမကြီးများပါဝင်ပါသည်။",
+      "options": [
+        {
+          "size": "ဆိုဒ်သေး - 2ပေ 4ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "120,000"
+        },
+        {
+          "size": "ဆိုဒ်ကြီး - 3ပေ 6ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "270,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Myanmar Country Map",
+      "description": "Includes cities across the whole country of Myanmar, motor roads, railways, and ASEAN highways.",
+      "options": [
+        {
+          "size": "Small Size - 2ft x 4ft",
+          "material": "Vinyl",
+          "price": "120,000 MMK"
+        },
+        {
+          "size": "Large Size - 3ft x 6ft",
+          "material": "Vinyl",
+          "price": "270,000 MMK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "yangon-city",
+    "image": "yangon_ciy.jpg",
+    "my": {
+      "title": "ရန်ကုန်မြို့",
+      "description": "ရန်ကုန်မြို့အတွင်းရှိ စည်ပင်သာယာနယ်နမိတ် 33 မြို့နယ် နှင့် သန်လျင်သီလဝါအပိုင်းထိပါဝင်သည်။ စက်မှုဇုန်များ၊ ကားလမ်း၊ ရထားလမ်း၊ ဘုရား၊ ပန်းခြံ၊ အထင်ကရအဆောက်အဦးများနှင့် အစိုးရအဆောက်အဦးများပါဝင်ပါသည်။",
+      "options": [
+        {
+          "size": "4ပေ 6ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "360,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Yangon City",
+      "description": "Covers 33 municipal townships within Yangon as well as the Thanlyin-Thilawa section. Includes industrial zones, roads, railways, pagodas, parks, landmarks, and government buildings.",
+      "options": [
+        {
+          "size": "4ft x 6ft",
+          "material": "Vinyl",
+          "price": "360,000 MMK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "north-dagon",
+    "image": "north_dagon.jpg",
+    "my": {
+      "title": "မြောက်ဒဂုံမြို့နယ်",
+      "description": "မြောက်ဒဂုံမြို့နယ်တစ်ခုလုံး၏မြေပုံဖြစ်သည်။ ရပ်ကွက် လမ်းသွယ် နာမည်များ၊ ရပ်ကွက်အရေအတွက်နှင့် လူဦးရေစာရင်းအထိပါဝင်ပါသည်။",
+      "options": [
+        {
+          "size": "2ပေ 3ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "90000"
+        }
+      ]
+    },
+    "en": {
+      "title": "North Dagon Township",
+      "description": "A complete map of North Dagon Township. Includes names of wards and lanes, the number of wards, and population census data.",
+      "options": [
+        {
+          "size": "2ft x 3ft",
+          "material": "Vinyl",
+          "price": "90,000 MMK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mandalay-city",
+    "image": "mondalay.jpg",
+    "my": {
+      "title": "မန္တလေးမြို့",
+      "description": "မန္တလေးမြို့ကွက်ဧရိယာကို ချုံငုံရေးဆွဲထားသောမြေပုံဖြစ်ပါသည်။ မဟာအောင်မြေမြို့နယ်၊ ချမ်းအေးသာဇံမြို့နယ်၊ ချမ်းမြသာစည်မြို့နယ်၊ ပြည်ကြီးတံခွန်မြို့နယ်၊ အောင်မြေသာဇံမြို့နယ် စုစုပေါင်း မြို့နယ် ၅ခု ဧရိယာ အထိပါဝင်သည်။ လမ်းနာမည်များ၊ ဘုရား၊ ကျောင်း၊ အစိုးရအဆောက်အဦး၊ ဘဏ် စသည့်ဒေတာများပါဝင်သည်။",
+      "options": [
+        {
+          "size": "3ပေ 4ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "180,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Mandalay City",
+      "description": "An overview map of the Mandalay urban area. Covers a total of 5 townships: Maha Aungmye, Chanayethazan, Chanmyathazi, Pyigyidagun, and Aungmyethazan. Includes street names, pagodas, schools/monasteries, government buildings, banks, and other points of interest.",
+      "options": [
+        {
+          "size": "3ft x 4ft",
+          "material": "Vinyl",
+          "price": "180,000 MMK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "naypyitaw-city",
+    "image": "naypyitaw.png",
+    "my": {
+      "title": "နေပြည်တော်မြို့",
+      "description": "နေပြည်တော် မြို့အတွင်းရှိလမ်းနာမည်များ၊ ဘုရား၊ ကျောင်း၊ အစိုးရအဆောက်အဦး၊ ဘဏ် စသည့်ဒေတာများပါဝင်သည်။",
+      "options": [
+        {
+          "size": "4ပေ 6ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "360,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Naypyidaw City",
+      "description": "Includes street names within Naypyidaw, pagodas, schools/monasteries, government buildings, banks, and other data.",
+      "options": [
+        {
+          "size": "4ft x 6ft",
+          "material": "Vinyl",
+          "price": "360,000 MMK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "yangon-region",
+    "image": "yangon_region.jpg",
+    "my": {
+      "title": "ရန်ကုန်တိုင်းခရိုင်များပြမြေပုံ",
+      "description": "ရန်ကုန်တိုင်းအတွင်းရှိ ခရိုင် ဧရိယာများ၊ ရွာပွိုင့်များကို အဓိပြပေးသောမြေပုံဖြစ်သည်။ ကားလမ်း၊ ရထားလမ်းနှင့် ရွာနာမည်များ၊ ခရိုင်ဧရိယာများပါဝင်သည်။",
+      "options": []
+    },
+    "en": {
+      "title": "Yangon Region Districts Map",
+      "description": "Primarily highlights district areas and village points within Yangon Region. Includes motor roads, railways, village names, and district boundaries.",
+      "options": []
+    }
+  },
+  {
+    "id": "myitkyina-city",
+    "image": "myitkyina.png",
+    "my": {
+      "title": "မြစ်ကြီးနားမြို့",
+      "description": "မြစ်ကြီးနာမြို့အတွင်းရှိ လမ်းနာမည်များ၊ ရပ်ကွက်နယ်နမိတ်၊ ဘုရား၊ ကျောင်း၊ အစိုးရအဆောက်အဦး၊ ဘဏ် စသည့်ဒေတာများပါဝင်သည်။",
+      "options": [
+        {
+          "size": "5ပေပတ်လည်",
+          "material": "ဗီနိုင်း",
+          "price": "375,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Myitkyina City",
+      "description": "Includes street names within Myitkyina, ward boundaries, pagodas, schools/monasteries, government buildings, banks, and other points of interest.",
+      "options": [
+        {
+          "size": "5ft x 5ft (square)",
+          "material": "Vinyl",
+          "price": "375,000 MMK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dagon-myothit-district",
+    "image": "Dagon Myothit District.jpg",
+    "my": {
+      "title": "ဒဂုံမြို့သစ်ခရိုင်",
+      "description": "ဒဂုံ ၄မြို့နယ်လုံးကိုချုံငုံရေးဆွဲထားသောမြေပုံဖြစ်ပါသည်။ လမ်းနာမည်များ၊ ဘုရား၊ ကျောင်း၊ အစိုးရအဆောက်အဦး၊ ဘဏ် စသည့်ဒေတာများပါဝင်သည်။",
+      "options": [
+        {
+          "size": "3ပေ 4ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "180,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Dagon Myothit District",
+      "description": "A comprehensive overview map covering all 4 Dagon townships. Includes street names, pagodas, schools/monasteries, government buildings, banks, and other data.",
+      "options": [
+        {
+          "size": "3ft x 4ft",
+          "material": "Vinyl",
+          "price": "180,000 MMK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bago-city",
+    "image": "bago.jpg",
+    "my": {
+      "title": "ပဲခူးမြို့",
+      "description": "ပဲခူးမြို့အတွင်းရှိ လမ်းနာမည်များ၊ ဘုရား၊ ကျောင်း၊ အစိုးရအဆောက်အဦး၊ ဘဏ် စသည့်ဒေတာများပါဝင်သည်။",
+      "options": [
+        {
+          "size": "3ပေ 4ပေ",
+          "material": "ဗီနိုင်း",
+          "price": "180,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Bago City",
+      "description": "Includes street names within Bago, pagodas, schools/monasteries, government buildings, banks, and related data.",
+      "options": [
+        {
+          "size": "3ft x 4ft",
+          "material": "Vinyl",
+          "price": "180,000 MMK"
+        }
+      ]
+    }
+  }
+]
