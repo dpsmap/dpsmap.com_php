@@ -1,0 +1,510 @@
+{
+  "cities": {
+    "amarapura": {
+      "key": "amarapura",
+      "name": { "en": "Amarapura", "my": "အမရပူရ" },
+      "url": "https://dpsmap.com/amarapura/",
+      "meta": {
+        "title": "Amarapura Map | DPS Map — Precision Cartography",
+        "description": "Explore the complete Amarapura map from DPS Map, with regional information and a direct link to the map download page.",
+        "keywords": "Amarapura map, Mandalay region, U Bein Bridge, Taungthaman Lake, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Region map", "my": "ဒေသန္တရမြေပုံ" },
+        "title": { "en": "The Map of Amarapura", "my": "အမရပူရမြို့နယ် မြေပုံ" },
+        "desc": { "en": "Discover Amarapura with a detailed regional map created by DPS Map for travel, planning, education, and business use.", "my": "ခရီးသွားလာရေး၊ ဒေသဆိုင်ရာစီမံကိန်း၊ ပညာရေးနှင့် စီးပွားရေးလုပ်ငန်းများအတွက် DPS Map မှ တိကျစွာ ရေးဆွဲထုတ်ဝေထားသော အမရပူရမြေပုံ။" }
+      },
+      "about": {
+        "title": { "en": "About Amarapura", "my": "အမရပူရ အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "Amarapura is a historic township in Myanmar's Mandalay Region and served as a royal capital during the Konbaung era. Today it is known for its Buddhist traditions, traditional silk weaving, lakeside scenery, and cultural landmarks.",
+            "my": "အမရပူရသည် မန္တလေးတိုင်းဒေသကြီးအတွင်းရှိ သမိုင်းဝင်မြို့နယ်တစ်ခုဖြစ်ပြီး ကုန်းဘောင်ခေတ်ကာလက မင်းနေပြည်တော်အဖြစ် တည်ရှိခဲ့သည်။ ယနေ့ခေတ်တွင် ဗုဒ္ဓဘာသာယဉ်ကျေးမှုဓလေ့များ၊ ရိုးရာပိုးထည်ယက်လုပ်ငန်းများ၊ သာယာလှပသော ရေကန်ရှုခင်းများနှင့် ရှေးဟောင်းအဆောက်အအုံများဖြင့် ထင်ရှားသည်။"
+          },
+          {
+            "en": "A detailed local map helps visitors and field teams understand the connections between the old city area, Taungthaman Lake, major monasteries, local roads, and nearby Mandalay destinations.",
+            "my": "တိကျသော မြေပုံသည် ရှေးဟောင်းမြို့ဧရိယာ၊ တောင်သမန်အင်း၊ အဓိကကျောင်းတိုက်ကြီးများ၊ ဒေသတွင်းလမ်းကွန်ရက်များနှင့် အနီးနားရှိ မန္တလေးဒေသချိတ်ဆက်မှုများကို အလွယ်တကူ လေ့လာသိရှိနိုင်စေပါသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "Mandalay", "label": { "en": "Region", "my": "တိုင်းဒေသကြီး" } },
+          { "value": "U Bein Bridge", "label": { "en": "Famous Landmark", "my": "ထင်ရှားသောအမှတ်အသား" } },
+          { "value": "Historic", "label": { "en": "Royal Capital", "my": "ရှေးဟောင်းမင်းနေပြည်" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/assets/amarapura-map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Amarapura Map", "my": "အမရပူရမြေပုံ" },
+        "intro": { "en": "To download the full and complete Amarapura Map:", "my": "အမရပူရမြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Press Download below to open the map download page.", "my": "Download ခလုတ်ကို နှိပ်ပါ။" },
+          { "en": "Choose the Amarapura Map and provide your contact details.", "my": "အမရပူရမြေပုံကို ရွေးချယ်ပြီး အချက်အလက်များ ဖြည့်စွက်ပါ။" },
+          { "en": "DPS Map will send the direct download link to your email address.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Amarapura"
+      },
+      "landmarksSectionTitle": { "en": "Places to Explore", "my": "လေ့လာလည်ပတ်စရာနေရာများ" },
+      "landmarksSectionIntro": { "en": "Important landmarks and cultural areas commonly included in an Amarapura visit.", "my": "အမရပူရသို့ ရောက်ရှိပါက မဖြစ်မနေ သွားရောက်လေ့လာသင့်သော အထင်ကရနေရာများ။" },
+      "landmarks": [
+        { "title": { "en": "U Bein Bridge", "my": "ဦးပိန်တံတား" }, "desc": { "en": "A celebrated teak bridge crossing Taungthaman Lake and one of the world's oldest and longest teakwood bridges.", "my": "တောင်သမန်အင်းကို ဖြတ်သန်းတည်ဆောက်ထားပြီး ကမ္ဘာပေါ်တွင် သက်တမ်းအရင့်ဆုံးနှင့် အရှည်ဆုံး ကျွန်းသားတံတားကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Taungthaman Lake", "my": "တောင်သမန်အင်း" }, "desc": { "en": "A scenic natural lake surrounded by local communities, agriculture, monasteries, and world-famous sunset viewpoints.", "my": "ဒေသခံလူထု၊ စိုက်ပျိုးရေးလုပ်ငန်းများ၊ ကျောင်းတိုက်များနှင့် ကမ္ဘာကျော် နေဝင်ဆည်းဆာရှုခင်းများ ဝန်းရံထားသော သဘာဝအင်းကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Maha Gandhayon Monastery", "my": "မဟာဂန္ဓာရုံကျောင်းတိုက်" }, "desc": { "en": "A major Buddhist monastic learning center reflecting Amarapura's strong and continuing monastic traditions.", "my": "သံဃာတော်ထောင်ချီ စာပေသင်ယူရာ မြန်မာနိုင်ငံ၏ အထင်ကရ သံဃာ့တက္ကသိုလ်ကြီးတစ်ခု ဖြစ်သည်။" } },
+        { "title": { "en": "Pahtodawgyi Pagoda", "my": "ပုထိုးတော်ကြီးစေတီ" }, "desc": { "en": "A prominent historic pagoda associated with the former royal capital and its classical religious architecture.", "my": "ကုန်းဘောင်ခေတ် ဘကြီးတော်မင်းလက်ထက် တည်ထားခဲ့သော သမိုင်းဝင် စေတီတော်ကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Bagaya Monastery", "my": "ဗားကရာကျောင်းတိုက်" }, "desc": { "en": "A traditional teak monastery known for its intricate wooden carvings and tranquil historic atmosphere.", "my": "ရှေးဟောင်း ကျွန်းသစ်ပန်းပုလက်ရာများနှင့် အေးချမ်းသော သမိုင်းဝင် ကျောင်းတော်ကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Silk Weaving Workshops", "my": "ရိုးရာပိုးထည်ယက်လုပ်ငန်းများ" }, "desc": { "en": "Local artisan workshops preserving Amarapura's long-established weaving skills and Acheik textile patterns.", "my": "အမရပူရ၏ နာမည်ကျော် အချိတ်ပိုးထည်များနှင့် ရိုးရာရက်ကန်းလက်ရာများကို ထိန်းသိမ်းထားရာ နေရာများဖြစ်သည်။" } }
+      ]
+    },
+
+    "bagan": {
+      "key": "bagan",
+      "name": { "en": "Bagan", "my": "ပုဂံ" },
+      "url": "https://dpsmap.com/bagan/",
+      "meta": {
+        "title": "Bagan Tourist Map & Guide | DPS Map",
+        "description": "Download Bagan archaeological map and travel guide. Over 2,500 Buddhist temples and stupas mapped in high resolution by DPS Map.",
+        "keywords": "Bagan map, Bagan archaeological zone, Myanmar travel map, Bagan temples, UNESCO Bagan, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "UNESCO Heritage Map", "my": "ယူနက်စကို ကမ္ဘာ့အမွေအနှစ်မြေပုံ" },
+        "title": { "en": "The Map of Bagan", "my": "ပုဂံရှေးဟောင်းယဉ်ကျေးမှုနယ်မြေ မြေပုံ" },
+        "desc": { "en": "Bagan was the capital city of the Pagan Kingdom from 1044 until 1297, home to over 2,500 Buddhist stupas, temples, and UNESCO world heritage monuments.", "my": "ပုဂံပြည်သည် မြန်မာနိုင်ငံ၏ ပထမဆုံးသော မင်းဆက်ဖြစ်သည့် ပုဂံခေတ်၏ မြို့တော်ဖြစ်ခဲ့ပြီး စေတီပုထိုးပေါင်း ၂,၅၀၀ ကျော် စုဝေးရာ ကမ္ဘာ့အထင်ကရ ရှေးဟောင်းယဉ်ကျေးမှုနယ်မြေ ဖြစ်သည်။" }
+      },
+      "about": {
+        "title": { "en": "About Bagan Heritage", "my": "ပုဂံအကြောင်း အကျဉ်းချုပ်" },
+        "paragraphs": [
+          {
+            "en": "Today the area is home to more than 2,500 Buddhist stupas, temples and monasteries – the largest and densest concentration of Buddhist monuments in the world – but at the kingdom's height there were over 10,000.",
+            "my": "ယနေ့ခေတ်တွင် စေတီပုထိုးနှင့် ကျောင်းတိုက်ပေါင်း ၂,၅၀၀ ကျော် ကျန်ရှိနေပြီး ကမ္ဘာပေါ်တွင် ဗုဒ္ဓဘာသာ အထိမ်းအမှတ်အဆောက်အအုံ အထူထပ်ဆုံးနေရာဖြစ်သည်။ ခေတ်ဦးအထွတ်အထိပ်ကာလက စေတီပုထိုးပေါင်း ၁၀,၀၀၀ ကျော်အထိ ရှိခဲ့သည်။"
+          },
+          {
+            "en": "Bagan is the premier cultural and tourist destination in Myanmar, located on the east bank of the Ayeyarwaddy River, featuring majestic brick architecture, lacquerware crafts, and stunning sunsets.",
+            "my": "ဧရာဝတီမြစ်ကမ်းအရှေ့ဘက်တွင် တည်ရှိပြီး မြန်မာနိုင်ငံ၏ အဓိက ခရီးသွားဆွဲဆောင်ရာဒေသဖြစ်ကာ လက်ရာမြောက် ပုဂံပန်းတော့လက်ရာများ၊ လာကာဝဲ (ယွန်းထည်) လုပ်ငန်းများနှင့် နေဝင်ဆည်းဆာ အလှအပများဖြင့် ထင်ရှားသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "2,500+", "label": { "en": "Temples & Stupas", "my": "ဘုရားစေတီများ" } },
+          { "value": "1044 AD", "label": { "en": "Kingdom Founded", "my": "ပုဂံခေတ်အစ" } },
+          { "value": "1:25,000", "label": { "en": "Map Scale", "my": "မြေပုံစကေး" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/assets/images/Bagan.png",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Bagan High-Res Digital Map", "my": "ပုဂံဒစ်ဂျစ်တယ်မြေပုံ" },
+        "intro": { "en": "To download the complete high-resolution Bagan Tourist & Archaeological Map:", "my": "ပုဂံမြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Click the Download button below.", "my": "Download ခလုတ်ကို နှိပ်ပါ။" },
+          { "en": "Fill out the contact form and verification.", "my": "ဆက်သွယ်ရန်အချက်အလက်ကို ဖြည့်စွက်ပါ။" },
+          { "en": "Receive the direct download link instantly via email.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Bagan"
+      },
+      "landmarksSectionTitle": { "en": "Key Temples & Visitor Highlights", "my": "လေ့လာရန် အဓိကဘုရားနှင့် ပုထိုးများ" },
+      "landmarksSectionIntro": { "en": "The most renowned temples and architectural wonders across the Bagan plains.", "my": "ပုဂံဒေသတွင် အထင်ရှားဆုံးနှင့် ဗိသုကာလက်ရာ အပြောင်မြောက်ဆုံး စေတီပုထိုးများ။" },
+      "landmarks": [
+        { "title": { "en": "Ananda Temple", "my": "အာနန္ဒာဘုရား" }, "desc": { "en": "Masterpiece of Mon-style early temple architecture built in 1090 AD by King Kyansittha, housing four 9.5-meter standing Buddhas.", "my": "၁၀၉၀ ခုနှစ်တွင် ကျန်စစ်သားမင်း တည်ထားခဲ့သော မွန်လက်ရာ အစောပိုင်းဗိသုကာလက်ရာဖြစ်ပြီး ၉.၅ မီတာ မတ်ရပ်ဗုဒ္ဓရုပ်ပွားတော် ၄ ဆူ ကိန်းဝပ်တော်မူသည်။" } },
+        { "title": { "en": "Shwezigon Pagoda", "my": "ရွှေစည်းခုံစေတီတော်" }, "desc": { "en": "The prototype for all golden stupas across Myanmar, founded by King Anawrahta in 1059 and completed by King Kyansittha in 1090.", "my": "မြန်မာနိုင်ငံတစ်ဝန်းရှိ ရွှေစေတီများ၏ မူလစံပြစေတီတော်ဖြစ်ပြီး အနော်ရထာမင်း စတင်တည်ကာ ကျန်စစ်သားမင်း ပြီးစီးစေခဲ့သည်။" } },
+        { "title": { "en": "Thatbyinnyu Temple", "my": "သဗ္ဗညုဘုရား" }, "desc": { "en": "Towering at over 66 meters, Thatbyinnyu is the highest temple monument across the entire Bagan plains, built by King Alaungsithu in 1144.", "my": "အမြင့် ၆၆ မီတာကျော်ရှိပြီး ပုဂံမြေပြင်တစ်ခုလုံးတွင် အမြင့်ဆုံး စေတီတော်ဖြစ်ကာ ၁၁၄၄ ခုနှစ်တွင် အလောင်းစည်သူမင်း တည်ထားခဲ့သည်။" } },
+        { "title": { "en": "Dhammayangyi Temple", "my": "ဓမ္မရံကြီးဘုရား" }, "desc": { "en": "Bagan's most massive temple structure with the finest brick masonry work, built during the reign of King Narathu in 1167.", "my": "ပုဂံဒေသတွင် အကြီးမားဆုံး အဆောက်အအုံဖြစ်ပြီး အကောင်းမွန်ဆုံး အုတ်စီလက်ရာများဖြင့် ၁၁၆၇ ခုနှစ် နရသူမင်းလက်ထက်တွင် တည်ဆောက်ခဲ့သည်။" } }
+      ]
+    },
+
+    "inlay": {
+      "key": "inlay",
+      "name": { "en": "Inle Lake", "my": "အင်းလေးကန်" },
+      "url": "https://dpsmap.com/inlay/",
+      "meta": {
+        "title": "Inlay Map - Inle Lake Map & Travel Guide, Myanmar | DPS Map",
+        "description": "Download Inle Lake tourist map and travel guide. Detailed maps of floating gardens, stilt villages, Phaung Daw Oo Pagoda, and Shan Plateau.",
+        "keywords": "Inlay Map, Inle Lake Map, Intha leg rowers, Nyaungshwe, Shan State map, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Highland Lake Map", "my": "ရှမ်းကုန်းပြင်မြင့် ရေကန်မြေပုံ" },
+        "title": { "en": "The Map of Inlay Lake", "my": "အင်းလေးကန် မြေပုံ" },
+        "desc": { "en": "Inlay Lake is located in the heart of the Shan Plateau, a beautiful highland lake 900 meters above sea level, famous for its leg-rowing Inthas and floating gardens.", "my": "ရှမ်းကုန်းပြင်မြင့်၏ နှလုံးသားတွင် တည်ရှိပြီး ပင်လယ်ရေမျက်နှာပြင်ထက် ပေ ၉၀၀ အမြင့်ရှိ သဘာဝအင်းလေးကန်၊ ရေပေါ်ဥယျာဉ်များနှင့် တစ်ခွင်တစ်ပြင် ထင်ရှားသည့် ဒေသ။" }
+      },
+      "about": {
+        "title": { "en": "About Inlay Lake (Inle)", "my": "အင်းလေးကန် အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "This vast picturesque lake, 900 metres above sea-level, is one of the main tourist attractions in Myanmar. The lake, 22 km long and 10 km across, has a population of some 150,000, many living on floating islands.",
+            "my": "အင်းလေးကန်သည် အလျား ၂၂ ကီလိုမီတာနှင့် အနံ ၁၀ ကီလိုမီတာရှိပြီး ရေပေါ်ကျွန်းများပေါ်တွင် နေထိုင်ကြသော လူဦးရေ ၁၅၀,၀၀၀ ခန့်ရှိသည့် မြန်မာနိုင်ငံ၏ အဓိက ခရီးသွားဆွဲဆောင်ရာ နေရာတစ်ခု ဖြစ်သည်။"
+          },
+          {
+            "en": "The Intha people are the lake dwellers unique for their leg-rowing traditional boats, floating markets (such as Ywama), lotus silk weaving, and scenic natural beauty.",
+            "my": "အင်းသူအင်းသားတို့၏ ထူးခြားလှသည့် တစ်ဖက်တံခွန်ခြေထောက်ဖြင့် လှေလှော်နည်းစနစ်၊ ရေပေါ်ဈေး (ရွာမဈေး)၊ ကြာချည်ယက္ကန်းနှင့် သဘာဝအလှအပများကြောင့် ကမ္ဘာကျော်ကြားသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "900m", "label": { "en": "Above Sea Level", "my": "ပင်လယ်ရေမျက်နှာပြင်ထက်" } },
+          { "value": "22 km", "label": { "en": "Lake Length", "my": "အင်းအလျား" } },
+          { "value": "150K", "label": { "en": "Population", "my": "လူဦးရေ" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/inlay/images/inlay_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Inlay Map", "my": "အင်းလေးမြေပုံ" },
+        "intro": { "en": "To download the full and complete Inlay Map:", "my": "အင်းလေးမြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Press Download below.", "my": "Download ခလုတ်ကို နှိပ်ပါ။" },
+          { "en": "Complete the form and press submit.", "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။" },
+          { "en": "You will receive the download link via email instantly.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Inlay"
+      },
+      "landmarksSectionTitle": { "en": "Visitor Guide & Attractions", "my": "ခရီးသွားလမ်းညွှန်နှင့် လေ့လာစရာများ" },
+      "landmarksSectionIntro": { "en": "Essential highlights and travel information for exploring Inle Lake.", "my": "အင်းလေးဒေသသို့ သွားရောက်လည်ပတ်ရာတွင် သိရှိထားသင့်သည့် အချက်အလက်များ။" },
+      "landmarks": [
+        { "title": { "en": "How to Get There", "my": "သွားရောက်ရန် လမ်းကြောင်း" }, "desc": { "en": "Fly from Yangon to Heho airport (approx. 1 hour), or take domestic flights from Mandalay (20 mins). Overland travel across the Shan Plateau is also available.", "my": "ရန်ကုန်မှ ဟဲဟိုးလေဆိပ်သို့ လေယာဉ်ဖြင့် ၁ နာရီခန့်၊ မန္တလေးမှ မိနစ် ၂၀ ခန့် သွားရောက်နိုင်ပြီး ကုန်းလမ်းခရီးဖြင့်လည်း သွားရောက်နိုင်ပါသည်။" } },
+        { "title": { "en": "Where to Stay", "my": "တည်းခိုရန်နေရာများ" }, "desc": { "en": "Cottage-style hotels built on stilts over the lake water, or modern hotels in Nyaungshwe, the main gateway town to Inlay Lake.", "my": "ကန်ရေပြင်ပေါ်ရှိ ရေပေါ်ဟိုတယ်များ သို့မဟုတ် အင်းလေး၏ အဓိကဝင်ပေါက် ညောင်ရွှေမြို့ရှိ ဟိုတယ်များတွင် တည်းခိုနိုင်ပါသည်။" } },
+        { "title": { "en": "Ywama Floating Market", "my": "ရွာမ ရေပေါ်ဈေး" }, "desc": { "en": "The largest village on the lake with a web of canals, traditional teak houses on large wooden poles, and bustling floating market activities.", "my": "တူးမြောင်းကွန်ရက်များ၊ ရိုးရာကျွန်းတိုင်ကြီးများပေါ်ရှိ သစ်သားအိမ်များနှင့် စည်ကားသော ရေပေါ်ဈေးရောင်းဝယ်မှုများရှိသည့် အကြီးဆုံးရွာဖြစ်သည်။" } }
+      ]
+    },
+
+    "kyaiktiyo": {
+      "key": "kyaiktiyo",
+      "name": { "en": "Kyaiktiyo", "my": "ကျိုက်ထီးရိုး" },
+      "url": "https://dpsmap.com/kyaiktiyo/",
+      "meta": {
+        "title": "Kyaiktiyo Map - Golden Rock Map & Guide | DPS Map",
+        "description": "Download Kyaiktiyo Golden Rock tourist map and pilgrimage guide. Detailed map of Kinpun base camp, mountain trekking trails, and Kyaikhto township.",
+        "keywords": "Kyaiktiyo Map, Golden Rock Myanmar, Kyaikhto map, Mon State pilgrimage, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Sacred Pilgrimage Map", "my": "ဆံတော်ရှင် ဘုရားဖူးမြေပုံ" },
+        "title": { "en": "The Map of Kyaiktiyo (Golden Rock)", "my": "ကျိုက်ထီးရိုး ဆံတော်ရှင် ကျောက်တောင် မြေပုံ" },
+        "desc": { "en": "This mystical pagoda built in the enshrinement of Buddha relic stands on a gold gilded boulder, precariously perched on the edge of the hill over 1,100 meters above sea level.", "my": "ပင်လယ်ရေမျက်နှာပြင်အထက် ပေ ၁,၁၀၀ ကျော်အထက် တောင်စွန်းတွင် တည်ရှိသော ရွှေချထားသည့် ကျောက်တောင်ပေါ်တွင် တည်ထားသည့် နာမည်ကျော် ဘုရားစေတီနှင့် လမ်းညွှန်မြေပုံ။" }
+      },
+      "about": {
+        "title": { "en": "About Kyaiktiyo - Golden Rock", "my": "ကျိုက်ထီးရိုး ဆံတော်ရှင် အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "The big boulder, the circumference of which is about 50 feet, rests on the edge of the cliff. At a glance, defying gravity, it appears that the boulder will fall at a slight push, yet it has stood balanced for centuries.",
+            "my": "ပတ်လည် အချင်းပေ ၅၀ ခန့်ရှိသော ကြီးမားသည့်ကျောက်တောင်ကြီးသည် တောင်စွန်းအစွန်ဆုံးတွင် တည်ရှိနေပြီး တချက်ကြည့်လိုက်လျှင် အသာတွန်းလိုက်ရုံဖြင့် လိမ့်ကျသွားမည့်ပုံစံ ထင်ရသော်လည်း သဘာဝအတိုင်း တည်ငြိမ်စွာ တည်ရှိနေသည်။"
+          },
+          {
+            "en": "The pagoda on top of the boulder is called in Mon language Kyaik-I-thi-ro, which means 'pagoda carried by a hermit on the head'. Kyaikhto is about 160 km from Yangon, with Kinpun base camp serving as the foot of the hill.",
+            "my": "ကျောက်တောင်ပေါ်ရှိ စေတီတော်ကို မွန်ဘာသာဖြင့် 'ကျိုက်-ဣ-သိ-ရော' ဟု ခေါ်ဆိုပြီး ရသေ့ဦးခေါင်းပေါ်တွင် ဆောင်ထားသော စေတီဟု အဓိပ္ပာယ်ရသည်။ ရန်ကုန်မှ ၁၆၀ ကီလိုမီတာဝေးကွာပြီး ကင်ပွန်းစခန်းမှတဆင့် တက်ရောက်ရသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "1,100m+", "label": { "en": "Above Sea Level", "my": "ပင်လယ်ရေမျက်နှာပြင်ထက်" } },
+          { "value": "50 ft", "label": { "en": "Boulder Size", "my": "ကျောက်တောင်အချင်း" } },
+          { "value": "160 km", "label": { "en": "From Yangon", "my": "ရန်ကုန်မှအကွာအဝေး" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/kyaiktiyo/images/kyaiktiyo_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Kyaiktiyo Map", "my": "ကျိုက်ထီးရိုးမြေပုံ" },
+        "intro": { "en": "To download the full and complete Kyaiktiyo Map:", "my": "ကျိုက်ထီးရိုးမြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Press Download below.", "my": "Download ကိုနှိပ်ပါ။" },
+          { "en": "Complete the form and press submit.", "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။" },
+          { "en": "You will receive the download link via email.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Kyaiktiyo"
+      },
+      "landmarksSectionTitle": { "en": "Pilgrimage Route & Key Spots", "my": "ဘုရားဖူးလမ်းကြောင်းနှင့် အဓိကနေရာများ" },
+      "landmarksSectionIntro": { "en": "Important transit points and scenic stations on the journey to the Golden Rock.", "my": "ကျိုက်ထီးရိုးတောင်တော်သို့ တက်ရောက်ရာ လမ်းတစ်လျှောက်ရှိ အဓိကမှတ်တိုင်များ။" },
+      "landmarks": [
+        { "title": { "en": "Kinpun Base Camp", "my": "ကင်ပွန်းစခန်း" }, "desc": { "en": "The primary base camp at the foot of the mountain where open-top pilgrim trucks and mountain trail hiking routes depart.", "my": "ကျိုက်ထီးရိုးတောင်တက် ကားကြီးများ စတင်ထွက်ခွာရာနှင့် တောင်ခြေ အဓိကအခြေစိုက်စခန်း ဖြစ်သည်။" } },
+        { "title": { "en": "Yathae Taung (Hermit Hill)", "my": "ရသေ့တောင်စခန်း" }, "desc": { "en": "Intermediate mountain stop where the cable car terminal and scenic walking paths ascend to the summit platform.", "my": "ကေဘယ်လ်ကား စတင်စီးနင်းနိုင်ပြီး တောင်ထိပ်သို့ ဆက်လက်တက်ရောက်ရာ အလယ်စခန်းဖြစ်သည်။" } },
+        { "title": { "en": "Kyaikhto Township", "my": "ကျိုက်ထိုမြို့နယ်" }, "desc": { "en": "The administrative town connecting Sittaung River bridge, railway station, highway transit, and regional commerce.", "my": "စစ်တောင်းတံတား၊ ရထားလမ်းနှင့် ကားလမ်းမကြီးများ ဆုံစည်းရာ မွန်ပြည်နယ်၏ အချက်အချာမြို့ဖြစ်သည်။" } }
+      ]
+    },
+
+    "mawlamying": {
+      "key": "mawlamying",
+      "name": { "en": "Mawlamyine", "my": "မော်လမြိုင်" },
+      "url": "https://dpsmap.com/mawlamying/",
+      "meta": {
+        "title": "Mawlamyine Map | DPS Map — Precision Cartography",
+        "description": "Explore Mawlamyaing with detailed city maps from DPS Map. Capital of Mon State, historic port, Thanlwin River landmarks and download access.",
+        "keywords": "Mawlamying Map, Mawlamyine city map, Mon State map, Kyaikthanlan, Moulmein, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Mon State City Map", "my": "မွန်ပြည်နယ် မြို့မြေပုံ" },
+        "title": { "en": "The Map of Mawlamyaing", "my": "မော်လမြိုင်မြို့မြေပုံ" },
+        "desc": { "en": "Explore Mawlamyaing, the capital of Mon State and a historic port city on the Thanlwin River.", "my": "သံလွင်မြစ်ကမ်းပေါ်ရှိ မွန်ပြည်နယ်၏ မြို့တော်နှင့် သမိုင်းဝင်ဆိပ်ကမ်းမြို့ မော်လမြိုင်ကို လေ့လာပါ။" }
+      },
+      "about": {
+        "title": { "en": "About Mawlamyaing", "my": "မော်လမြိုင် အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "Mawlamyaing, formerly known as Moulmein, is the capital of Mon State, Myanmar. It served as the administrative capital of British Lower Burma and became a thriving teak port from 1826 to 1862. Its strategic position made it the first British seaport in Southeast Asia.",
+            "my": "မော်လမြိုင်သည် ယခင်က Moulmein ဟု လူသိများပြီး မြန်မာနိုင်ငံ မွန်ပြည်နယ်၏ မြို့တော်ဖြစ်သည်။ ၁၈၂၆ မှ ၁၈၆၂ အတွင်း ဗြိတိသျှအောက်မြန်မာပြည်၏ အုပ်ချုပ်ရေးမြို့တော်နှင့် သစ်ကုန်သွယ်မှု ထွန်းကားသော ဆိပ်ကမ်းမြို့ဖြစ်ခဲ့သည်။"
+          },
+          {
+            "en": "Originally a Mon city, Mawlamyaing has a long history shaped by conflict, trade and cultural exchange. Its best-known landmark is Kyaikthanlan Pagoda, traditionally dated to 875 AD, alongside colonial-era architecture and scenic viewpoints.",
+            "my": "မူလက မွန်မြို့တစ်မြို့ဖြစ်သော မော်လမြိုင်သည် ရှည်လျားသည့် သမိုင်းကြောင်းရှိပြီး အေဒီ ၈၇၅ ခန့်က တည်ခဲ့သော ကျိုက်သလ္လံစေတီ၊ ကိုလိုနီခေတ်လက်ရာများနှင့် သံလွင်မြစ်ရှုခင်းများဖြင့် သာယာလှပပါသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "Mon State", "label": { "en": "State Capital", "my": "ပြည်နယ်မြို့တော်" } },
+          { "value": "Moulmein", "label": { "en": "Historic Port", "my": "သမိုင်းဝင်ဆိပ်ကမ်း" } },
+          { "value": "875 AD", "label": { "en": "Kyaikthanlan Era", "my": "ကျိုက်သလ္လံစေတီသမိုင်း" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/mawlamying/images/mawlamying.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Mawlamyaing Map", "my": "မော်လမြိုင်မြေပုံ" },
+        "intro": { "en": "To download the full and complete Mawlamyaing Map:", "my": "မော်လမြိုင်မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Open the DPS Map Download page.", "my": "DPS Map Download စာမျက်နှာသို့ သွားပါ။" },
+          { "en": "Choose the Mawlamyaing or Mon map option and enter your details.", "my": "မော်လမြိုင် သို့မဟုတ် မွန်မြေပုံကို ရွေးချယ်ပြီး အချက်အလက်များ ဖြည့်စွက်ပါ။" },
+          { "en": "Check your inbox for the download link email.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Mawlamying"
+      },
+      "landmarksSectionTitle": { "en": "Key Landmarks & Highlights", "my": "ထင်ရှားသော အမှတ်အသားများနှင့် နေရာများ" },
+      "landmarksSectionIntro": { "en": "Famous attractions across Mawlamyaing and the Thanlwin River waterfront.", "my": "မော်လမြိုင်မြို့နှင့် သံလွင်မြစ်ကမ်းတစ်လျှောက်ရှိ အဓိကလည်ပတ်စရာများ။" },
+      "landmarks": [
+        { "title": { "en": "Kyaikthanlan Pagoda", "my": "ကျိုက်သလ္လံစေတီတော်" }, "desc": { "en": "The highest pagoda on the ridge overlooking the entire city, Thanlwin River, and Bilu Island.", "my": "မြို့တစ်ခုလုံး၊ သံလွင်မြစ်နှင့် ဘီလူးကျွန်းတို့ကို စီးမိုးကြည့်ရှုနိုင်သော တောင်တန်းပေါ်ရှိ အထင်ကရ စေတီတော်ကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Strand Road & Waterfront", "my": "ကမ်းနားလမ်း" }, "desc": { "en": "Scenic river promenade with sunset viewpoints, historic docks, local eateries, and night market life.", "my": "နေဝင်ဆည်းဆာရှုခင်း၊ သမိုင်းဝင်ဆိပ်ကမ်းများနှင့် ဒေသထွက် အစားအသောက်များဖြင့် စည်ကားသော မြစ်ကမ်းနားလမ်းဖြစ်သည်။" } },
+        { "title": { "en": "Gaungse Kyun (Shampoo Island)", "my": "ခေါင်းဆေးကျွန်း" }, "desc": { "en": "A picturesque rocky islet on the Thanlwin River famous for Inzabu Pagoda and royal hair-washing ceremonies.", "my": "အင်းဇဗ္ဗူစေတီတည်ရှိပြီး ရှေးမြန်မာမင်းများ သျှောင်ချွတ်ခေါင်းဆေးမင်္ဂလာ ပြုလုပ်ခဲ့သည့် သံလွင်မြစ်တွင်းရှိ ကျွန်းငယ်လေးဖြစ်သည်။" } }
+      ]
+    },
+
+    "mrauku": {
+      "key": "mrauku",
+      "name": { "en": "Mrauk-U", "my": "မြောက်ဦး" },
+      "url": "https://dpsmap.com/mrauku/",
+      "meta": {
+        "title": "Mrauk-U Map | DPS Map — Precision Cartography",
+        "description": "Explore the ancient capital of Mrauk-U with DPS Map. Detailed stone fortress temples, archaeological heritage, and map download.",
+        "keywords": "Mrauk-U Map, Mrauk U archaeological map, Rakhine State, Shitthaung Pagoda, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Ancient City Map", "my": "ရှေးဟောင်းမြို့တော် မြေပုံ" },
+        "title": { "en": "The Map of Mrauk-U", "my": "မြောက်ဦးရှေးဟောင်းမြို့တော် မြေပုံ" },
+        "desc": { "en": "Mrauk-U is an economically and culturally important ancient capital of Rakhine State, renowned for its magnificent stone pagodas and fortress architecture.", "my": "ရခိုင်ပြည်နယ်၏ သမိုင်းဝင်ရှေးဟောင်းမင်းနေပြည်တော်ဖြစ်ပြီး ကျောက်ထွင်းဗိသုကာလက်ရာများ၊ ခံတပ်ပုံစံ စေတီပုထိုးများနှင့် မြောက်ဦးဒေသမြေပုံ။" }
+      },
+      "about": {
+        "title": { "en": "About Mrauk-U", "my": "မြောက်ဦး အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "Mrauk-U served as the capital of the Mrauk-U Kingdom from 1430 to 1784. During its golden age, it was a thriving commercial hub and trading port in Southeast Asia, comparable to major European cities.",
+            "my": "မြောက်ဦးသည် ၁၄၃၀ မှ ၁၇၈၄ အထိ မြောက်ဦးရခိုင်မင်းဆက်၏ မင်းနေပြည်တော်အဖြစ် တည်ရှိခဲ့သည်။ အထွတ်အထိပ်ကာလတွင် အရှေ့တောင်အာရှ၏ ကုန်သွယ်ရေးဆိပ်ကမ်းမြို့ကြီးအဖြစ် အလွန်ဖွံ့ဖြိုးခဲ့သည်။"
+          },
+          {
+            "en": "The ancient city is protected by extensive stone fortification walls, moats, and natural hill barriers, featuring famous heritage sites such as Shwethayar, Koe Thaung, and Dindaw-kan pagodas.",
+            "my": "သဘာဝတောင်တန်းများ၊ ကျောက်မြို့ရိုးခံတပ်များနှင့် ကျုံးများဖြင့် ကာရံထားပြီး ရှစ်သောင်း၊ ကိုးသောင်း၊ ဒုက္ကန်သိမ် အစရှိသည့် ထင်ရှားသော ကျောက်စေတီပုထိုးများ တည်ရှိပါသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "1430 AD", "label": { "en": "Founded Year", "my": "တည်ထောင်သည့်နှစ်" } },
+          { "value": "Ancient", "label": { "en": "Royal Capital", "my": "ရှေးဟောင်းမင်းနေပြည်" } },
+          { "value": "Heritage", "label": { "en": "Stone Fortress", "my": "ကျောက်ခံတပ်ယဉ်ကျေးမှု" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/mrauku/images/mrauku_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Mrauk-U Map", "my": "မြောက်ဦးမြေပုံ" },
+        "intro": { "en": "To download the full and complete Mrauk-U Map:", "my": "မြောက်ဦးမြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Press Download below.", "my": "Download ခလုတ်ကို နှိပ်ပါ။" },
+          { "en": "Complete the form with your email address.", "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။" },
+          { "en": "Receive the direct download link via email.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Mrauku"
+      },
+      "landmarksSectionTitle": { "en": "Archaeological Treasures", "my": "ထင်ရှားသော ကျောက်စေတီပုထိုးများ" },
+      "landmarksSectionIntro": { "en": "Unrivalled stone architecture and Buddhist heritage in Mrauk-U.", "my": "မြောက်ဦးဒေသရှိ ဗိသုကာအပြောင်မြောက်ဆုံး ရှေးဟောင်းအမွေအနှစ်များ။" },
+      "landmarks": [
+        { "title": { "en": "Shitthaung Pagoda (Temple of 80,000 Images)", "my": "ရှစ်သောင်းဘုရား" }, "desc": { "en": "Built in 1535 by King Min Bin, featuring a massive central stupa, defensive stone walls, and inner gallery labyrinth with 80,000 Buddha images.", "my": "၁၅၃၅ ခုနှစ်တွင် မင်းဗာဘုရင် တည်ထားခဲ့ပြီး ဗုဒ္ဓရုပ်ပွားတော် ၈၀,၀၀၀ နှင့် ကျောက်ထွင်းရုပ်လုံးရုပ်ကြွများ ကိန်းဝပ်ရာ ဥမင်လိုဏ်ဂူကြီး ဖြစ်သည်။" } },
+        { "title": { "en": "Koe Thaung Pagoda (Temple of 90,000 Images)", "my": "ကိုးသောင်းဘုရား" }, "desc": { "en": "The largest temple in Mrauk-U, constructed by King Min Dikkha in 1553, housing 90,000 Buddha statues along stone tiered walls.", "my": "မြောက်ဦးဒေသတွင် အကြီးမားဆုံး ဘုရားကျောင်းတော်ကြီးဖြစ်ပြီး ဗုဒ္ဓရုပ်ပွားတော် ၉၀,၀၀၀ ထုဆစ်ပူဇော်ထားသည်။" } },
+        { "title": { "en": "Htukkanthein Temple", "my": "ဒုက္ကန်သိမ်" }, "desc": { "en": "Bunker-like stone ordination hall designed as a fortress refuge during wartime, decorated with 180 stone relief sculptures.", "my": "စစ်မက်ဘေးအန္တရာယ်ကာကွယ်နိုင်သော ခံတပ်ပုံစံ ကျောက်ထွင်း သိမ်တော်ကြီးဖြစ်ပြီး ကျောက်ရုပ်ကြွ ၁၈၀ ကျော်ရှိသည်။" } }
+      ]
+    },
+
+    "pyinoolwin": {
+      "key": "pyinoolwin",
+      "name": { "en": "Pyin Oo Lwin", "my": "ပြင်ဦးလွင်" },
+      "url": "https://dpsmap.com/pyinoolwin/",
+      "meta": {
+        "title": "Pyin Oo Lwin Map (Maymyo) | DPS Map — Precision Cartography",
+        "description": "Explore and request the detailed map of Pyin Oo Lwin, historically known as May Myoo. Botanical gardens, waterfalls, colonial architecture and map download.",
+        "keywords": "Pyin Oo Lwin Map, Maymyo map, National Kandawgyi Gardens, Mandalay hill station, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Highland Hill Station Map", "my": "တောင်ပေါ်စခန်းမြို့ မြေပုံ" },
+        "title": { "en": "The Map of Pyin Oo Lwin", "my": "ပြင်ဦးလွင်မြို့ (မေမြို့) မြေပုံ" },
+        "desc": { "en": "Explore and request the detailed map of Pyin Oo Lwin, historically known as May Myoo, renowned for cool climate, botanical gardens, and colonial heritage.", "my": "အေးချမ်းသာယာသော ရာသီဥတု၊ ကန်တော်ကြီးဥယျာဉ်၊ ရေတံခွန်များနှင့် ကိုလိုနီခေတ်အမွေအနှစ်များဖြင့် ထင်ရှားသည့် ပြင်ဦးလွင်မြို့မြေပုံ။" }
+      },
+      "about": {
+        "title": { "en": "About Pyin Oo Lwin (Maymyo)", "my": "ပြင်ဦးလွင် (မေမြို့) အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "Pyin Oo Lwin, located in the Shan Hills 67 km east of Mandalay at an elevation of 1,070 meters, was founded as a British colonial hill station named Maymyo in 1896.",
+            "my": "မန္တလေးမြို့၏ အရှေ့ဘက် ၆၇ ကီလိုမီတာအကွာ ပင်လယ်ရေမျက်နှာပြင်အထက် မီတာ ၁,၀၇၀ (ပေ ၃,၅၀၀ ကျော်) အမြင့် ရှမ်းကုန်းပြင်မြင့်ပေါ်တွင် တည်ရှိပြီး ၁၈၉၆ တွင် စတင်တည်ထောင်ခဲ့သော တောင်ပေါ်မြို့ဖြစ်သည်။"
+          },
+          {
+            "en": "It is celebrated for the National Kandawgyi Botanical Gardens, Pwe Kauk and Anisakan waterfalls, coffee and strawberry farms, horse-drawn carriages, and English country houses.",
+            "my": "အမျိုးသားကန်တော်ကြီး ရုက္ခဗေဒဥယျာဉ်၊ ပွဲကောက်နှင့် အနီးစခန်းရေတံခွန်များ၊ ကော်ဖီနှင့် စတော်ဘယ်ရီစိုက်ခင်းများ၊ မြင်းလှည်းများနှင့် ရှေးဟောင်းအဆောက်အအုံများကြောင့် အပန်းဖြေခရီးသွားများ အလွန်နှစ်သက်ကြသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "1,070m", "label": { "en": "Elevation", "my": "ပင်လယ်ရေမျက်နှာပြင်ထက်" } },
+          { "value": "67 km", "label": { "en": "From Mandalay", "my": "မန္တလေးမှအကွာအဝေး" } },
+          { "value": "1896", "label": { "en": "Established Year", "my": "စတင်တည်ထောင်သည့်နှစ်" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/pyinoolwin/images/pyinoolwin_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Pyin Oo Lwin Map", "my": "ပြင်ဦးလွင်မြေပုံ" },
+        "intro": { "en": "To request the full and complete Pyin Oo Lwin Map:", "my": "ပြင်ဦးလွင်မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Enter your contact information in the download request form.", "my": "အချက်အလက်များကို ဖြည့်စွက်ပါ။" },
+          { "en": "Submit your request carefully.", "my": "တောင်းဆိုမှုကို submit ပြုလုပ်ပါ။" },
+          { "en": "DPS Map will send the download link to your email address.", "my": "သင့်အီးမေးလ်သို့ ဒေါင်းလုဒ်လင့်ခ် ပေးပို့ပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Pyinoolwin"
+      },
+      "landmarksSectionTitle": { "en": "Famous Attractions & Highlights", "my": "ထင်ရှားသော အပန်းဖြေနေရာများ" },
+      "landmarksSectionIntro": { "en": "Top attractions and destinations to visit in Pyin Oo Lwin.", "my": "ပြင်ဦးလွင်မြို့တွင် လည်ပတ်လေ့လာစရာ အဓိကနေရာများ။" },
+      "landmarks": [
+        { "title": { "en": "National Kandawgyi Gardens", "my": "အမျိုးသား ကန်တော်ကြီးဥယျာဉ်" }, "desc": { "en": "A 435-acre botanical garden established in 1915, featuring hundreds of indigenous orchid species, floral exhibits, and serene pine walk paths.", "my": "၁၉၁၅ ခုနှစ်တွင် တည်ထောင်ခဲ့ပြီး ဧက ၄၀၀ ကျော် ကျယ်ဝန်းသည့် ရိုးရာသစ်ခွများ၊ ပန်းဥယျာဉ်နှင့် သဘာဝထင်းရှူးတောများရှိရာ ဥယျာဉ်ကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Purcell Clock Tower", "my": "ပန်းဆက် နာရီစင်" }, "desc": { "en": "Historic colonial clock tower built in 1934 in the center of town, matching the Big Ben chime bells.", "my": "၁၉၃၄ ခုနှစ်တွင် လန်ဒန်မြို့ ဂိလက်နှင့်ဂျွန်စတင်ကုမ္ပဏီမှ ထုတ်လုပ်ပြီး လန်ဒန်ဘစ်ဘင်နာရီစင်သံနှင့် တူညီသောအသံမြည်သည့် မြို့လယ်နာရီစင်ဖြစ်သည်။" } },
+        { "title": { "en": "Anisakan & Pwe Kauk Waterfalls", "my": "အနီးစခန်းနှင့် ပွဲကောက်ရေတံခွန်များ" }, "desc": { "en": "Spectacular natural tiered cascades set in lush rainforest ravines popular for nature hikes and picnics.", "my": "သဘာဝတောတောင်စိမ်းလန်းမှုများကြားတွင် စီးဆင်းနေသော သာယာလှပသည့် ရေတံခွန်ကြီးများ ဖြစ်သည်။" } }
+      ]
+    },
+
+    "sittwe": {
+      "key": "sittwe",
+      "name": { "en": "Sittwe", "my": "စစ်တွေ" },
+      "url": "https://dpsmap.com/sittwe/",
+      "meta": {
+        "title": "Sittwe Map | DPS Map — Precision Cartography",
+        "description": "Explore the complete Sittwe map from DPS Map. Capital of Rakhine State, Kaladan River estuary, View Point beach, and map download.",
+        "keywords": "Sittwe Map, Sittwe city map, Rakhine State capital, Kaladan River, View Point beach, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Coastal Capital Map", "my": "ကမ်းရိုးတန်းမြို့တော် မြေပုံ" },
+        "title": { "en": "The Map of Sittwe", "my": "စစ်တွေမြို့မြေပုံ" },
+        "desc": { "en": "Sittwe is the capital city of Rakhine State, situated at the estuary of the Kaladan River on the Bay of Bengal.", "my": "ကုလားတန်မြစ်ဝနှင့် ဘင်္ဂလားပင်လယ်အော်ဆုံရာတွင် တည်ရှိသည့် ရခိုင်ပြည်နယ်၏ မြို့တော် စစ်တွေမြို့မြေပုံ။" }
+      },
+      "about": {
+        "title": { "en": "About Sittwe", "my": "စစ်တွေမြို့ အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "Sittwe serves as the administrative, commercial, and transportation hub of Rakhine State, with important coastal ports, scenic views, and historical cultural landmarks.",
+            "my": "စစ်တွေမြို့သည် ရခိုင်ပြည်နယ်၏ အုပ်ချုပ်ရေး၊ ကုန်သွယ်ရေးနှင့် သယ်ယူပို့ဆောင်ရေး အချက်အချာဖြစ်ပြီး သမိုင်းဝင်ဆိပ်ကမ်းများနှင့် ယဉ်ကျေးမှုအမွေအနှစ်များ တည်ရှိရာမြို့ဖြစ်သည်။"
+          },
+          {
+            "en": "Its coastal location and road connections make a clear city map useful for travel planning, education, fieldwork, local business, and regional transportation.",
+            "my": "ကမ်းရိုးတန်းတည်နေရာနှင့် လမ်းပန်းဆက်သွယ်ရေးကွန်ရက်များသည် ခရီးသွားလာရေး၊ ပညာရေး၊ ကွင်းဆင်းလုပ်ငန်းများနှင့် ဒေသဖွံ့ဖြိုးရေးအတွက် အလွန်အသုံးဝင်ပါသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "150K+", "label": { "en": "Population", "my": "လူဦးရေ" } },
+          { "value": "Capital", "label": { "en": "Rakhine State", "my": "ရခိုင်ပြည်နယ်မြို့တော်" } },
+          { "value": "Port", "label": { "en": "Coastal Hub", "my": "ပင်လယ်ဆိပ်ကမ်းမြို့" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/Sittwe.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Sittwe Map", "my": "စစ်တွေမြေပုံ" },
+        "intro": { "en": "To download the full and complete Sittwe Map:", "my": "စစ်တွေမြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Press Download below.", "my": "Download ခလုတ်ကို နှိပ်ပါ။" },
+          { "en": "Complete the form and press submit.", "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။" },
+          { "en": "You will receive the download link via email.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Sittwe"
+      },
+      "landmarksSectionTitle": { "en": "Coastal Attractions & Landmarks", "my": "ထင်ရှားသော နေရာများနှင့် ကမ်းခြေများ" },
+      "landmarksSectionIntro": { "en": "Popular sights and scenic viewpoints across Sittwe city.", "my": "စစ်တွေမြို့တွင် အထင်ရှားဆုံး လည်ပတ်စရာနေရာများ။" },
+      "landmarks": [
+        { "title": { "en": "View Point (Point Beach)", "my": "ဗျူးပွိုင့် ကမ်းခြေ" }, "desc": { "en": "The most famous public park and scenic promenade at the southern tip of Sittwe where the Kaladan River enters the Bay of Bengal.", "my": "ကုလားတန်မြစ်နှင့် ပင်လယ်ပြင်ဆုံရာ စစ်တွေမြို့တောင်ဘက်အစွန်းရှိ အလွန်သာယာသော အပန်းဖြေကမ်းခြေပန်းခြံ ဖြစ်သည်။" } },
+        { "title": { "en": "Shwe Zedi Monastery", "my": "ရွှေစေတီကျောင်းတိုက်" }, "desc": { "en": "Historic century-old monastery that played an important role in Myanmar's independence movement and religious education.", "my": "မြန်မာ့လွတ်လပ်ရေးကြိုးပမ်းမှုသမိုင်းတွင် အရေးပါခဲ့သည့် နှစ်တစ်ရာကျော် သက်တမ်းရှိ သမိုင်းဝင်ကျောင်းတိုက်ကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Rakhine State Cultural Museum", "my": "ရခိုင်ပြည်နယ် ယဉ်ကျေးမှုပြတိုက်" }, "desc": { "en": "Exhibition hall showcasing ancient Vesali, Mrauk-U, and Rakhine heritage, royal costumes, and ancient coins.", "my": "ဝေသာလီ၊ မြောက်ဦးနှင့် ရှေးခေတ်ရခိုင်ယဉ်ကျေးမှု အမွေအနှစ်များ၊ ဒင်္ဂါးများနှင့် ရှေးဟောင်းပစ္စည်းများ ပြသထားရာ ပြတိုက်ဖြစ်သည်။" } }
+      ]
+    },
+
+    "taunggyi": {
+      "key": "taunggyi",
+      "name": { "en": "Taunggyi", "my": "တောင်ကြီး" },
+      "url": "https://dpsmap.com/taunggyi/",
+      "meta": {
+        "title": "Taunggyi Map | DPS Map — Precision Cartography",
+        "description": "Download Taunggyi city map and Shan State guide. Fire balloon festival, Htam Sam Cave, Sulamuni Pagoda, Aythaya vineyard, and map download.",
+        "keywords": "Taunggyi Map, Shan State capital, Fire Balloon Festival, Htam Sam Cave, Kakku Pagodas, DPS Map"
+      },
+      "hero": {
+        "eyebrow": { "en": "Shan State Capital Map", "my": "ရှမ်းပြည်နယ်မြို့တော် မြေပုံ" },
+        "title": { "en": "The Map of Taunggyi", "my": "တောင်ကြီးမြို့မြေပုံ" },
+        "desc": { "en": "Taunggyi is the capital and largest city of Shan State, situated on a high mountain ridge 1,436 meters above sea level.", "my": "ပင်လယ်ရေမျက်နှာပြင်အထက် ပေ ၄,၇၀၀ ကျော် (၁,၄၃၆ မီတာ) တောင်တန်းပေါ်တွင် တည်ရှိသည့် ရှမ်းပြည်နယ်၏ မြို့တော် တောင်ကြီးမြို့မြေပုံ။" }
+      },
+      "about": {
+        "title": { "en": "About Taunggyi", "my": "တောင်ကြီးမြို့ အကြောင်း" },
+        "paragraphs": [
+          {
+            "en": "Taunggyi, meaning 'Huge Mountain', is the fifth largest city in Myanmar and serves as the vibrant commercial, administrative, and cultural capital of Shan State.",
+            "my": "တောင်ကြီးမြို့သည် မြန်မာနိုင်ငံ၏ ပဉ္စမမြောက် အကြီးဆုံးမြို့ဖြစ်ပြီး ရှမ်းပြည်နယ်၏ စီးပွားရေး၊ အုပ်ချုပ်ရေးနှင့် ယဉ်ကျေးမှုဆိုင်ရာ အဓိကမြို့တော် ဖြစ်သည်။"
+          },
+          {
+            "en": "The city is world-famous for its annual Tazaungdaing Fire Balloon Festival, crisp mountain air, 5-day rotating regional markets, wineries, and nearby cultural sites.",
+            "my": "နှစ်စဉ်ကျင်းပမြဲဖြစ်သော တန်ဆောင်တိုင် မီးပုံးပျံပွဲတော်ကြီး၊ သန့်ရှင်းလတ်ဆတ်သော တောင်ပေါ်လေ၊ ၅ ရက်တစ်ဈေး၊ စပျစ်ဝိုင်ခြံများနှင့် အနီးနားရှိ အထင်ကရနေရာများကြောင့် ထင်ရှားကျော်ကြားသည်။"
+          }
+        ],
+        "stats": [
+          { "value": "1,436m", "label": { "en": "Elevation", "my": "ပင်လယ်ရေမျက်နှာပြင်ထက်" } },
+          { "value": "Shan State", "label": { "en": "State Capital", "my": "ပြည်နယ်မြို့တော်" } },
+          { "value": "Nov Festival", "label": { "en": "Fire Balloons", "my": "တန်ဆောင်တိုင်မီးပုံးပျံ" } }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/taunggyi/images/taunggyi_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": { "en": "Taunggyi Map", "my": "တောင်ကြီးမြေပုံ" },
+        "intro": { "en": "To download the full and complete Taunggyi Map:", "my": "တောင်ကြီးမြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:" },
+        "steps": [
+          { "en": "Press Download below.", "my": "Download ကိုနှိပ်ပါ။" },
+          { "en": "Complete the form and press submit.", "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။" },
+          { "en": "You will receive the download link via email.", "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။" }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/?value=Taunggyi"
+      },
+      "landmarksSectionTitle": { "en": "Famous Attractions & Festivals", "my": "ထင်ရှားသော ပွဲတော်များနှင့် နေရာများ" },
+      "landmarksSectionIntro": { "en": "Top attractions, cultural events, and excursion destinations around Taunggyi.", "my": "တောင်ကြီးမြို့နှင့် ပတ်ဝန်းကျင်ရှိ အဓိကလည်ပတ်စရာများ။" },
+      "landmarks": [
+        { "title": { "en": "Tazaungdaing Fire Balloon Festival", "my": "တန်ဆောင်တိုင် မီးပုံးပျံပွဲတော်" }, "desc": { "en": "Spectacular week-long festival featuring giant handmade paper hot-air balloons and nighttime fireworks displays.", "my": "ညမီးကျည်မီးပုံးပျံများနှင့် နေ့လွှတ်အရုပ်မီးပုံးပျံများဖြင့် မြန်မာနိုင်ငံတစ်ဝန်း အလွန်ကျော်ကြားသော ပွဲတော်ကြီးဖြစ်သည်။" } },
+        { "title": { "en": "Htam Sam Cave", "my": "ထမ်းဆန်းဂူ" }, "desc": { "en": "Magnificent illuminated limestone karst cave filled with natural stalactites, stalagmites, and subterranean shrines.", "my": "သဘာဝကျောက်စက်မိုးမျှော်များ၊ ကျောက်ခက်များနှင့် အံ့ဩဖွယ်ရာ ရောင်စုံမီးများဖြင့် တန်ဆာဆင်ထားသော သဘာဝလိုဏ်ဂူကြီး ဖြစ်သည်။" } },
+        { "title": { "en": "Aythaya Vineyard & Winery", "my": "အေးသာယာ စပျစ်ဝိုင်ခြံ" }, "desc": { "en": "Myanmar's first commercial vineyard founded in 1999, perched on the slopes offering wine tasting and sunset views.", "my": "၁၉၉၉ ခုနှစ်တွင် စတင်တည်ထောင်ခဲ့သော မြန်မာနိုင်ငံ၏ ပထမဆုံး စပျစ်ဝိုင်ခြံနှင့် နေဝင်ဆည်းဆာရှုခင်း အပန်းဖြေစခန်းဖြစ်သည်။" } }
+      ]
+    }
+  },
+
+  "regionalPool": [
+    { "name": { "en": "Yangon Map", "my": "ရန်ကုန်မြေပုံ" }, "url": "https://dpsmap.com/yangon/", "tag": { "en": "Commercial Capital", "my": "စီးပွားရေးမြို့တော်" } },
+    { "name": { "en": "Mandalay Map", "my": "မန္တလေးမြေပုံ" }, "url": "https://dpsmap.com/mandalay/", "tag": { "en": "Cultural Capital", "my": "ယဉ်ကျေးမှုမြို့တော်" } },
+    { "name": { "en": "Bagan Map", "my": "ပုဂံမြေပုံ" }, "url": "https://dpsmap.com/bagan/", "tag": { "en": "UNESCO Heritage", "my": "ကမ္ဘာ့အမွေအနှစ်" } },
+    { "name": { "en": "Inle Lake Map", "my": "အင်းလေးမြေပုံ" }, "url": "https://dpsmap.com/inlay/", "tag": { "en": "Highland Lake", "my": "ရှမ်းကုန်းပြင်မြင့်" } },
+    { "name": { "en": "Taunggyi Map", "my": "တောင်ကြီးမြေပုံ" }, "url": "https://dpsmap.com/taunggyi/", "tag": { "en": "Shan State Capital", "my": "ရှမ်းပြည်နယ်မြို့တော်" } },
+    { "name": { "en": "Pyin Oo Lwin Map", "my": "ပြင်ဦးလွင်မြေပုံ" }, "url": "https://dpsmap.com/pyinoolwin/", "tag": { "en": "Hill Station", "my": "တောင်ပေါ်စခန်း" } },
+    { "name": { "en": "Amarapura Map", "my": "အမရပူရမြေပုံ" }, "url": "https://dpsmap.com/amarapura/", "tag": { "en": "Royal Capital", "my": "ရှေးဟောင်းမင်းနေပြည်" } },
+    { "name": { "en": "Mawlamyine Map", "my": "မော်လမြိုင်မြေပုံ" }, "url": "https://dpsmap.com/mawlamying/", "tag": { "en": "Mon State Capital", "my": "မွန်ပြည်နယ်မြို့တော်" } },
+    { "name": { "en": "Mrauk-U Map", "my": "မြောက်ဦးမြေပုံ" }, "url": "https://dpsmap.com/mrauku/", "tag": { "en": "Stone Fortress", "my": "ကျောက်ခံတပ်မြို့" } },
+    { "name": { "en": "Sittwe Map", "my": "စစ်တွေမြေပုံ" }, "url": "https://dpsmap.com/sittwe/", "tag": { "en": "Rakhine Capital", "my": "ရခိုင်ပြည်နယ်မြို့တော်" } },
+    { "name": { "en": "Kyaiktiyo Map", "my": "ကျိုက်ထီးရိုးမြေပုံ" }, "url": "https://dpsmap.com/kyaiktiyo/", "tag": { "en": "Golden Rock", "my": "ဆံတော်ရှင်" } },
+    { "name": { "en": "Naypyitaw Map", "my": "နေပြည်တော်မြေပုံ" }, "url": "https://dpsmap.com/naypyitaw/", "tag": { "en": "Union Territory", "my": "ပြည်ထောင်စုနယ်မြေ" } },
+    { "name": { "en": "Sagaing Map", "my": "စစ်ကိုင်းမြေပုံ" }, "url": "https://dpsmap.com/sagaing/", "tag": { "en": "Meditation Hills", "my": "စစ်ကိုင်းတောင်ရိုး" } },
+    { "name": { "en": "Myanmar Country Map", "my": "မြန်မာနိုင်ငံမြေပုံ" }, "url": "https://dpsmap.com/myanmar/", "tag": { "en": "National Map", "my": "တစ်နိုင်ငံလုံးမြေပုံ" } }
+  ]
+}

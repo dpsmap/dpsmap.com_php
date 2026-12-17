@@ -1,0 +1,1634 @@
+{
+  "regions": {
+    "administrative-boundaries": {
+      "key": "administrative-boundaries",
+      "name": {
+        "en": "Myanmar Administrative Boundaries",
+        "my": "မြန်မာနိုင်ငံ အုပ်ချုပ်ရေးနယ်နိမိတ်များ"
+      },
+      "url": "https://dpsmap.com/administrative-boundaries/",
+      "meta": {
+        "title": "Administrative Boundaries Map | Myanmar Administrative Map — DPS Map",
+        "description": "Explore administrative boundaries map of Myanmar, states, regions, districts and townships from DPS Map.",
+        "keywords": "Myanmar administrative boundaries, state boundaries, district boundaries, township GIS, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "National GIS Map",
+          "my": "နိုင်ငံလုံးဆိုင်ရာ GIS မြေပုံ"
+        },
+        "title": {
+          "en": "Myanmar Administrative Boundaries Map",
+          "my": "မြန်မာနိုင်ငံ အုပ်ချုပ်ရေးနယ်နိမိတ် မြေပုံ"
+        },
+        "desc": {
+          "en": "Comprehensive administrative boundary map of Myanmar covering all States, Regions, Union Territory, Districts, and Townships with precision cartographic survey data.",
+          "my": "ပြည်နယ်၊ တိုင်းဒေသကြီး၊ ပြည်ထောင်စုနယ်မြေ၊ ခရိုင်နှင့် မြို့နယ်အဆင့်ဆင့် အုပ်ချုပ်ရေးနယ်နိမိတ်များကို တိကျသော မြေပုံစနစ်ဖြင့် ရေးဆွဲဖော်ပြထားသော မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Administrative Boundaries",
+          "my": "အုပ်ချုပ်ရေးနယ်နိမိတ်များ အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Myanmar is divided into 7 States, 7 Regions, and 1 Union Territory (Naypyitaw). These are subdivided into districts, townships, ward, and village tracts, forming the nation's core administrative hierarchy.",
+            "my": "မြန်မာနိုင်ငံကို ပြည်နယ် ၇ ခု၊ တိုင်းဒေသကြီး ၇ ခုနှင့် ပြည်ထောင်စုနယ်မြေ ၁ ခု (နေပြည်တော်) အဖြစ် ဖွဲ့စည်းထားပြီး ယင်းတို့ကို ခရိုင်၊ မြို့နယ်၊ ရပ်ကွက်နှင့် ကျေးရွာအုပ်စုများအဖြစ် အဆင့်ဆင့် ခွဲဝေအုပ်ချုပ်ပါသည်။"
+          },
+          {
+            "en": "DPS Map provides precision boundary datasets in vector GIS formats (Shapefile, GeoJSON, MapInfo, AutoCAD) and high-resolution printable wall map layouts for planning, government, NGOs, and enterprise analysis.",
+            "my": "DPS Map မှ အုပ်ချုပ်ရေးနယ်နိမိတ်များကို စီမံကိန်းရေးဆွဲခြင်း၊ အစိုးရနှင့် NGO အဖွဲ့အစည်းများ၊ စီးပွားရေးလုပ်ငန်းများအတွက် GIS ဒေတာဖိုင်များ (Shapefile, GeoJSON, CAD) နှင့် ပုံနှိပ်မြေပုံကြီးများအဖြစ် ထုတ်ဝေပေးပါသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "15",
+            "label": {
+              "en": "States/Regions",
+              "my": "ပြည်နယ်/တိုင်း"
+            }
+          },
+          {
+            "value": "330+",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          },
+          {
+            "value": "GIS Ready",
+            "label": {
+              "en": "Vector Formats",
+              "my": "ဒစ်ဂျစ်တယ်ဒေတာ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/assets/images/districts_2024/myanmar/Myanmar.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Administrative Boundaries Map",
+          "my": "အုပ်ချုပ်ရေးနယ်နိမိတ် မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full Administrative Boundaries Map:",
+          "my": "အုပ်ချုပ်ရေးနယ်နိမိတ်မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Select boundary level and GIS format.",
+            "my": "လိုအပ်သော နယ်နိမိတ်အဆင့်နှင့် ဖော်မတ်ကို ရွေးချယ်ပါ။"
+          },
+          {
+            "en": "Receive the direct download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/new/index.html?value=Naypyidaw"
+      },
+      "landmarksSectionTitle": {
+        "en": "Boundary Levels & Applications",
+        "my": "နယ်နိမိတ်အဆင့်များနှင့် အသုံးချမှုများ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Standard geographic administrative levels supported in DPS cartographic data.",
+        "my": "DPS မြေပုံဒေတာတွင် ထည့်သွင်းရေးဆွဲထားသော အုပ်ချုပ်ရေးအဆင့်များ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "State & Region Level (Admin-1)",
+            "my": "ပြည်နယ်နှင့် တိုင်းဒေသကြီး အဆင့်"
+          },
+          "desc": {
+            "en": "Primary territorial boundaries covering all 14 states/regions and Naypyitaw Union Territory.",
+            "my": "ပြည်နယ်/တိုင်း ၁၄ ခုနှင့် နေပြည်တော် ပြည်ထောင်စုနယ်မြေ ပထမအဆင့် နယ်နိမိတ်များ။"
+          }
+        },
+        {
+          "title": {
+            "en": "District Level (Admin-2)",
+            "my": "ခရိုင်အဆင့် နယ်နိမိတ်များ"
+          },
+          "desc": {
+            "en": "Intermediate administrative subdivisions aggregating townships for regional administration and statistical planning.",
+            "my": "မြို့နယ်များကို စုစည်းထားသော ခရိုင်အဆင့် စီမံခန့်ခွဲရေးနှင့် စာရင်းအင်းနယ်နိမိတ်များ။"
+          }
+        },
+        {
+          "title": {
+            "en": "Township Level (Admin-3)",
+            "my": "မြို့နယ်အဆင့် နယ်နိမိတ်များ"
+          },
+          "desc": {
+            "en": "Detailed 330+ township boundaries complete with postal codes, administrative centers, and terrain layers.",
+            "my": "စာတိုက်သင်္ကေတ၊ ရုံးစိုက်ရာမြို့များနှင့် နယ်နိမိတ်မျဉ်းများပါဝင်သော မြို့နယ်ပေါင်း ၃၃၀ ကျော်။"
+          }
+        }
+      ]
+    },
+    "ayeyarwaddy": {
+      "key": "ayeyarwaddy",
+      "name": {
+        "en": "Ayeyarwaddy Region",
+        "my": "ဧရာဝတီတိုင်းဒေသကြီး"
+      },
+      "url": "https://dpsmap.com/ayeyarwaddy/",
+      "meta": {
+        "title": "Ayeyarwaddy Map | Ayeyarwaddy Region Map, Myanmar — DPS Map",
+        "description": "Ayeyarwaddy Region map, Myanmar — townships, districts, population, coastal beaches and downloadable map from DPS Map.",
+        "keywords": "Ayeyarwaddy Map, Pathein map, Delta region, Chaungtha, Ngwesaung, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Delta Region Map",
+          "my": "မြစ်ဝကျွန်းပေါ်ဒေသ မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Ayeyarwaddy Region",
+          "my": "ဧရာဝတီတိုင်းဒေသကြီး မြေပုံ"
+        },
+        "desc": {
+          "en": "Ayeyarwaddy Region occupies the deltaic plain of the Ayeyarwaddy River, renowned as the granary of Myanmar, famous for coastal beaches, riverine networks, and agriculture.",
+          "my": "မြန်မာနိုင်ငံ၏ စပါးကျီဟု တင်စားရသော မြစ်ဝကျွန်းပေါ်ဒေသ၊ သာယာလှပသည့် ကမ်းခြေများနှင့် မြစ်ချောင်းကွန်ရက်များ တည်ရှိရာ ဧရာဝတီတိုင်းဒေသကြီး မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Ayeyarwaddy Region",
+          "my": "ဧရာဝတီတိုင်းဒေသကြီး အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Ayeyarwaddy Region is bordered by Bago Region to the north and east, Yangon Region to the east, and the Bay of Bengal to the south and west. Its fertile soil and extensive river waterways make it Myanmar's leading producer of rice and fishery products.",
+            "my": "ဧရာဝတီတိုင်းဒေသကြီးသည် မြောက်ဘက်နှင့် အရှေ့ဘက်တွင် ပဲခူးတိုင်း၊ အရှေ့ဘက်တွင် ရန်ကုန်တိုင်း၊ တောင်ဘက်နှင့် အနောက်ဘက်တွင် ဘင်္ဂလားပင်လယ်အော်တို့နှင့် ထိစပ်နေပြီး စပါးနှင့် ရေထွက်ပစ္စည်း အဓိကထုတ်လုပ်ရာဒေသ ဖြစ်သည်။"
+          },
+          {
+            "en": "Pathein serves as the capital and major port city, famous for traditional Pathein umbrellas and cultural heritage. The region is also home to world-renowned beach destinations such as Chaungtha and Ngwesaung.",
+            "my": "ပုသိမ်မြို့သည် တိုင်းဒေသကြီး၏ မြို့တော်ဖြစ်ပြီး ပုသိမ်ထီးနှင့် သမိုင်းဝင်နေရာများ၊ ချောင်းသာနှင့် ငွေဆောင်ကဲ့သို့သော နာမည်ကျော် အပန်းဖြေကမ်းခြေများ တည်ရှိပါသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "6.2M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Pathein",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "26",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/ayeyar_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Ayeyarwaddy Region Map",
+          "my": "ဧရာဝတီတိုင်း မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Ayeyarwaddy Region Map:",
+          "my": "ဧရာဝတီတိုင်းဒေသကြီး မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Ayeyarwaddy"
+      },
+      "landmarksSectionTitle": {
+        "en": "Key Districts & Coastal Sights",
+        "my": "အဓိကခရိုင်များနှင့် ကမ်းခြေနေရာများ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Prominent economic hubs and beach resorts in Ayeyarwaddy.",
+        "my": "ဧရာဝတီတိုင်းဒေသကြီးအတွင်းရှိ အဓိကမြို့များနှင့် ခရီးသွားဆွဲဆောင်မှုများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Pathein Township & Port",
+            "my": "ပုသိမ်မြို့နယ်နှင့် ဆိပ်ကမ်း"
+          },
+          "desc": {
+            "en": "The commercial hub and river port known for traditional handcrafted Pathein parasols and Shwemokehtaw Pagoda.",
+            "my": "ရိုးရာပုသိမ်ထီးလုပ်ငန်းနှင့် ရွှေမုဋ္ဌောစေတီတော် တည်ရှိရာ စီးပွားရေးဆိပ်ကမ်းမြို့။"
+          }
+        },
+        {
+          "title": {
+            "en": "Ngwesaung & Chaungtha Beaches",
+            "my": "ငွေဆောင်နှင့် ချောင်းသာကမ်းခြေ"
+          },
+          "desc": {
+            "en": "Miles of pristine sandy coastline along the Bay of Bengal with international beach resorts and water sports.",
+            "my": "ဘင်္ဂလားပင်လယ်အော်ကမ်းခြေတစ်လျှောက် သာယာလှပသော ငွေရောင်သဲသောင်ပြင်နှင့် အပန်းဖြေဟိုတယ်များ။"
+          }
+        },
+        {
+          "title": {
+            "en": "Hinthada & Pyapon Delta Hubs",
+            "my": "ဟင်္သာတနှင့် ဖျာပုံ မြို့များ"
+          },
+          "desc": {
+            "en": "Vital agricultural trading centers and waterway transport nodes across the lower delta.",
+            "my": "မြစ်ဝကျွန်းပေါ်ဒေသ၏ အဓိက စိုက်ပျိုးရေးနှင့် ရေကြောင်းကုန်သွယ်ရေး ဗဟိုချက်များ။"
+          }
+        }
+      ]
+    },
+    "bago": {
+      "key": "bago",
+      "name": {
+        "en": "Bago Region",
+        "my": "ပဲခူးတိုင်းဒေသကြီး"
+      },
+      "url": "https://dpsmap.com/bago/",
+      "meta": {
+        "title": "Bago Map | Bago Region Map, Myanmar — DPS Map",
+        "description": "Bago Region map, Myanmar. Detailed maps, townships, Hanthawaddy royal heritage, and geographic data from DPS Map.",
+        "keywords": "Bago Map, Bago Region map, Shwemawdaw, Hanthawaddy Palace, Pyay map, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Historic Royal Region",
+          "my": "သမိုင်းဝင်မင်းနေပြည် မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Bago Region",
+          "my": "ပဲခူးတိုင်းဒေသကြီး မြေပုံ"
+        },
+        "desc": {
+          "en": "Bago Region is a historically rich region in lower-central Myanmar, home to the ancient Mon kingdom of Hanthawaddy, Pyay, and major transit expressways.",
+          "my": "ရှေးဟောင်းဟံသာဝတီ မင်းနေပြည်တော်၊ သရေခတ္တရာပျူမြို့ဟောင်းနှင့် လမ်းပန်းဆက်သွယ်ရေး အချက်အချာဖြစ်သည့် ပဲခူးတိုင်းဒေသကြီး မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Bago Region",
+          "my": "ပဲခူးတိုင်းဒေသကြီး အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Bago Region is divided into Eastern and Western sections separated by the Bago Yoma mountain range. It borders Naypyitaw and Mandalay to the north, Kayin and Mon to the east, Yangon to the south, and Ayeyarwaddy and Magway to the west.",
+            "my": "ပဲခူးတိုင်းဒေသကြီးကို ပဲခူးရိုးမတောင်တန်းက အရှေ့နှင့် အနောက်ပိုင်းအဖြစ် ပိုင်းခြားထားပြီး မြောက်ဘက်တွင် နေပြည်တော်၊ မန္တလေး၊ အရှေ့ဘက်တွင် ကရင်၊ မွန်၊ တောင်ဘက်တွင် ရန်ကုန်၊ အနောက်ဘက်တွင် ဧရာဝတီ၊ မကွေးတို့နှင့် နယ်နိမိတ်ချင်း ထိစပ်နေသည်။"
+          },
+          {
+            "en": "The ancient royal city of Bago contains Shwemawdaw Pagoda (the tallest pagoda in Myanmar at 114m), Kanbawzathadi Palace, and Shwethalyaung reclining Buddha, making it an essential cultural corridor.",
+            "my": "ပဲခူးမြို့တွင် မြန်မာနိုင်ငံ၏ အမြင့်ဆုံး ရွှေမော်ဓောစေတီတော် (၁၁၄ မီတာ)၊ ကမ္ဘောဇသာဒီနန်းတော်နှင့် ရွှေသာလျောင်း ဗုဒ္ဓရုပ်ပွားတော်ကြီးတို့ တည်ရှိကာ သမိုင်းယဉ်ကျေးမှု အလွန်ကြွယ်ဝသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "4.9M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Bago",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "28",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/assets/images/districts_2024/bago/Bago.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Bago Region Map",
+          "my": "ပဲခူးတိုင်း မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Bago Region Map:",
+          "my": "ပဲခူးတိုင်းဒေသကြီး မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Bago"
+      },
+      "landmarksSectionTitle": {
+        "en": "Key Districts & Historical Sites",
+        "my": "အဓိကခရိုင်များနှင့် သမိုင်းဝင်နေရာများ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Notable ancient heritage monuments and regional centers in Bago.",
+        "my": "ပဲခူးတိုင်းဒေသကြီးအတွင်းရှိ အထင်ကရနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Kanbawzathadi Golden Palace",
+            "my": "ကမ္ဘောဇသာဒီ ရွှေနန်းတော်"
+          },
+          "desc": {
+            "en": "Reconstructed 16th-century royal palace of King Bayinnaung showcasing classical golden teak architecture.",
+            "my": "ဘုရင့်နောင်မင်းတရားကြီး၏ ၁၆ ရာစု ဟံသာဝတီ ရွှေနန်းတော်ကြီး။"
+          }
+        },
+        {
+          "title": {
+            "en": "Shwemawdaw Pagoda",
+            "my": "ရွှေမော်ဓော စေတီတော်"
+          },
+          "desc": {
+            "en": "Myanmar's highest golden stupa rising to 114 meters, housing sacred Buddha hair and tooth relics.",
+            "my": "ဆံတော်နှင့် သွားတော်ဓာတ်တော်များ ကိန်းဝပ်ရာ ဉာဏ်တော် ၃၇၄ ပေရှိ စေတီတော်ကြီး။"
+          }
+        },
+        {
+          "title": {
+            "en": "Pyay & Ancient Sri Ksetra",
+            "my": "ပြည်မြို့နှင့် သရေခတ္တရာပျူမြို့ဟောင်း"
+          },
+          "desc": {
+            "en": "UNESCO World Heritage Pyu Ancient City near the Ayeyarwaddy River with 5th to 9th-century stupas.",
+            "my": "ယူနက်စကို ကမ္ဘာ့အမွေအနှစ်စာရင်းဝင် သရေခတ္တရာ ရှေးဟောင်းပျူမြို့တော်။"
+          }
+        }
+      ]
+    },
+    "chin": {
+      "key": "chin",
+      "name": {
+        "en": "Chin State",
+        "my": "ချင်းပြည်နယ်"
+      },
+      "url": "https://dpsmap.com/chin/",
+      "meta": {
+        "title": "Chin Map | Chin State Map, Myanmar — DPS Map",
+        "description": "Chin State map, Myanmar — mountainous highlands, Hakha, Nat Ma Taung (Mount Victoria), Rih Lake and map download.",
+        "keywords": "Chin Map, Chin State map, Hakha, Mount Victoria, Nat Ma Taung, Rih Lake, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Mountain Highland Map",
+          "my": "တောင်တန်းဒေသ မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Chin State",
+          "my": "ချင်းပြည်နယ် မြေပုံ"
+        },
+        "desc": {
+          "en": "Chin State is located in western Myanmar along the borders with India and Bangladesh, known for its dramatic mountain ranges, rich cultural traditions, and temperate climate.",
+          "my": "အိန္ဒိယနှင့် ဘင်္ဂလားဒေ့ရှ်နိုင်ငံတို့ဖြင့် ထိစပ်နေပြီး မြင့်မားသော တောင်တန်းကြီးများ၊ သဘာဝရှုခင်းများနှင့် ထူးခြားသော ယဉ်ကျေးမှုများ တည်ရှိရာ ချင်းပြည်နယ် မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Chin State",
+          "my": "ချင်းပြည်နယ် အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Chin State is a mountainous region with few flat areas, featuring elevations up to 3,053 meters (10,016 ft) at Nat Ma Taung (Mount Victoria). It is bordered by Sagaing and Magway to the east, Rakhine to the south, Bangladesh to the southwest, and India to the west.",
+            "my": "ချင်းပြည်နယ်သည် တောင်တန်းထူထပ်သော ဒေသဖြစ်ပြီး ပင်လယ်ရေမျက်နှာပြင်အထက် ပေ ၁၀,၀၁၆ (၃,၀၅၃ မီတာ) အမြင့်ရှိ နတ်မတောင် (ဝိတိုရိယတောင်) တည်ရှိကာ အရှေ့ဘက်တွင် စစ်ကိုင်း၊ မကွေး၊ တောင်ဘက်တွင် ရခိုင်၊ အနောက်ဘက်တွင် အိန္ဒိယနိုင်ငံတို့နှင့် ထိစပ်နေသည်။"
+          },
+          {
+            "en": "Hakha serves as the state capital, while Mindat and Kanpetlet are renowned gateways for ecotourism, rhododendron forests, and Mount Victoria national park trekking.",
+            "my": "ဟားခါးမြို့သည် ပြည်နယ်၏ မြို့တော်ဖြစ်ပြီး မင်းတပ်နှင့် ကန်ပက်လက်မြို့များသည် တောင်ဇလပ်ပန်းများနှင့် နတ်မတောင် အမျိုးသားဥယျာဉ် သဘာဝခရီးသွားလုပ်ငန်းအတွက် အလွန်ထင်ရှားသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "500K+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Hakha",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "9",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/ChinMap.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Chin State Map",
+          "my": "ချင်းပြည်နယ် မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Chin State Map:",
+          "my": "ချင်းပြည်နယ် မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Chin"
+      },
+      "landmarksSectionTitle": {
+        "en": "Natural Wonders & Highlands",
+        "my": "သဘာဝအလှအပများနှင့် အထင်ကရနေရာများ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Famous mountains, lakes and cultural destinations across Chin State.",
+        "my": "ချင်းပြည်နယ်အတွင်းရှိ နာမည်ကျော် သဘာဝအပန်းဖြေနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Nat Ma Taung (Mount Victoria)",
+            "my": "နတ်မတောင် (ဝိတိုရိယတောင်)"
+          },
+          "desc": {
+            "en": "ASEAN Heritage Park and Myanmar's third highest peak covered in rare alpine flora and red rhododendron blooms.",
+            "my": "အာဆီယံ အမွေအနှစ်ဥယျာဉ်နှင့် အမြင့်ပေ ၁၀,၀၁၆ ပေရှိ တောင်ဇလပ်ပန်းများ ပွင့်လန်းရာ တောင်ထိပ်။"
+          }
+        },
+        {
+          "title": {
+            "en": "Rih Lake (Heart-Shaped Lake)",
+            "my": "ရိဒ်ရေကန် (အသည်းပုံရေကန်)"
+          },
+          "desc": {
+            "en": "A naturally heart-shaped freshwater lake situated in Falam Township near the India-Myanmar border.",
+            "my": "မြန်မာ-အိန္ဒိယ နယ်စပ်အနီး ဖလမ်းမြို့နယ်တွင် တည်ရှိသည့် သဘာဝအသည်းပုံ ရေကန်ကြီး။"
+          }
+        },
+        {
+          "title": {
+            "en": "Mindat & Kanpetlet Heritage",
+            "my": "မင်းတပ်နှင့် ကန်ပက်လက် ဒေသ"
+          },
+          "desc": {
+            "en": "Traditional mountain townships famous for traditional nose-flute playing and highland pine forests.",
+            "my": "ရိုးရာနှာခေါင်းပလွေမှုတ်ဓလေ့နှင့် ထင်းရှူးတောများ ဝန်းရံထားသော တောင်ပေါ်မြို့များ။"
+          }
+        }
+      ]
+    },
+    "kachin": {
+      "key": "kachin",
+      "name": {
+        "en": "Kachin State",
+        "my": "ကချင်ပြည်နယ်"
+      },
+      "url": "https://dpsmap.com/kachin/",
+      "meta": {
+        "title": "Kachin Map | Kachin State Map, Myanmar — DPS Map",
+        "description": "Kachin State map, Myanmar — northern highlands, Myitkyina, Putao snow peaks, Indawgyi Lake and downloadable map from DPS Map.",
+        "keywords": "Kachin Map, Kachin State map, Myitkyina, Putao, Hkakabo Razi, Indawgyi Lake, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Northern Alpine Map",
+          "my": "မြောက်ဖျားနှင်းတောင်ဒေသ မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Kachin State",
+          "my": "ကချင်ပြည်နယ် မြေပုံ"
+        },
+        "desc": {
+          "en": "Kachin State is the northernmost state of Myanmar, bordered by China and India, featuring snow-capped Himalayan peaks, the confluence of the Ayeyarwaddy River, and jade mines.",
+          "my": "တရုတ်နှင့် အိန္ဒိယနိုင်ငံတို့ဖြင့် ထိစပ်နေပြီး ဟိမဝန္တာနှင်းဖုံးတောင်တန်းများ၊ ဧရာဝတီမြစ်ဆုံနှင့် ကျောက်စိမ်းရတနာမြေ တည်ရှိရာ ကချင်ပြည်နယ် မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Kachin State",
+          "my": "ကချင်ပြည်နယ် အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Kachin State contains Southeast Asia's highest mountain peak, Hkakabo Razi (5,881m / 19,295 ft), and Myanmar's largest inland freshwater body, Indawgyi Lake. It is bordered by China to the north and east, Shan State to the south, and Sagaing and India to the west.",
+            "my": "ကချင်ပြည်နယ်တွင် အရှေ့တောင်အာရှ၏ အမြင့်ဆုံး ခါကာဘိုရာဇီ နှင်းဖုံးတောင်ထိပ် (၅,၈၈၁ မီတာ) နှင့် အကြီးဆုံး သဘာဝအင်းတော်ကြီးကန် တည်ရှိပြီး သဘာဝပတ်ဝန်းကျင် အလွန်ကြွယ်ဝသည်။"
+          },
+          {
+            "en": "Myitkyina is the state capital situated along the Ayeyarwaddy River, celebrated for the annual Manaw Festival and the scenic Myitsone confluence where the Mali and N'Mai rivers merge.",
+            "my": "မြစ်ကြီးနားမြို့သည် ပြည်နယ်၏ မြို့တော်ဖြစ်ပြီး နှစ်စဉ်ကျင်းပသော မနောပွဲတော်နှင့် မေခ၊ မလိခမြစ်နှစ်စင်းဆုံစည်းရာ မြစ်ဆုံအလှရှုခင်းတို့ဖြင့် ထင်ရှားသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "1.7M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Myitkyina",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "18",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/KachinMap.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Kachin State Map",
+          "my": "ကချင်ပြည်နယ် မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Kachin State Map:",
+          "my": "ကချင်ပြည်နယ် မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Kachin"
+      },
+      "landmarksSectionTitle": {
+        "en": "Northern Highlights & Sanctuaries",
+        "my": "မြောက်ဖျားအထင်ကရနေရာများနှင့် ဘေးမဲ့တောများ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Snow peaks, rivers and natural reserves across Kachin State.",
+        "my": "ကချင်ပြည်နယ်အတွင်းရှိ ထင်ရှားသော နေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Myitsone Confluence",
+            "my": "မြစ်ဆုံဒေသ"
+          },
+          "desc": {
+            "en": "Scenic geographic point where the crystal-clear N'Mai and Mali rivers join to form the mighty Ayeyarwaddy River.",
+            "my": "မေခနှင့် မလိခမြစ်နှစ်စင်း ဆုံစည်း၍ ဧရာဝတီမြစ် စတင်မြစ်ဖျားခံရာ သဘာဝအလှအပဒေသ။"
+          }
+        },
+        {
+          "title": {
+            "en": "Indawgyi Lake UNESCO Biosphere",
+            "my": "အင်းတော်ကြီးကန် ယူနက်စကို ဘေးမဲ့တော"
+          },
+          "desc": {
+            "en": "Myanmar's largest natural freshwater lake housing Shwe Myitzu floating pagoda and rare migratory birds.",
+            "my": "ရွှေမဉ္ဇူရေလယ်ဘုရားနှင့် ရှားပါးဆောင်းခိုငှက်များ ခိုလှုံရာ မြန်မာ့အကြီးဆုံး သဘာဝရေကန်ကြီး။"
+          }
+        },
+        {
+          "title": {
+            "en": "Putao & Himalayan Foothills",
+            "my": "ပူတာအိုနှင့် ဟိမဝန္တာတောင်ခြေ"
+          },
+          "desc": {
+            "en": "Picturesque valley town surrounded by snow-capped mountains, black orchid habitats, and white-water rafting rivers.",
+            "my": "ဆီးနှင်းဖုံးတောင်တန်းများ၊ သစ်ခွနက်များနှင့် သဘာဝစွန့်စားခရီးသွားတို့ နှစ်သက်ရာ ပူတာအိုချိုင့်ဝှမ်း။"
+          }
+        }
+      ]
+    },
+    "kayah": {
+      "key": "kayah",
+      "name": {
+        "en": "Kayah State",
+        "my": "ကယားပြည်နယ်"
+      },
+      "url": "https://dpsmap.com/kayah/",
+      "meta": {
+        "title": "Kayah Map | Kayah State Map, Myanmar — DPS Map",
+        "description": "Kayah State map, Myanmar — Loikaw, Taung Kwe Pagoda, Lawpita hydropower falls, and downloadable map from DPS Map.",
+        "keywords": "Kayah Map, Kayah State map, Loikaw, Taung Kwe Pagoda, Lawpita, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Eastern Plateau Map",
+          "my": "အရှေ့ဘက်ကုန်းပြင်မြင့် မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Kayah State",
+          "my": "ကယားပြည်နယ် မြေပုံ"
+        },
+        "desc": {
+          "en": "Kayah State is situated on the southern Shan Plateau along the Thanlwin (Salween) River basin, famous for limestone peaks, Lawpita waterfalls, and rich ethnic culture.",
+          "my": "သံလွင်မြစ်ဝှမ်းနှင့် ရှမ်းကုန်းပြင်မြင့်တောင်ဘက်စွန်းတွင် တည်ရှိပြီး ထုံးကျောက်တောင်တန်းများ၊ လောပိတရေအားလျှပ်စစ်နှင့် ရိုးရာယဉ်ကျေးမှုများ တည်ရှိရာ ကယားပြည်နယ် မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Kayah State",
+          "my": "ကယားပြည်နယ် အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Kayah State is the smallest state by area in Myanmar, bordered by Shan State to the north, Thailand (Mae Hong Son) to the east, and Kayin State to the south and west. The Bilu River flows through the state connecting Inle Lake to the Thanlwin River.",
+            "my": "ကယားပြည်နယ်သည် မြန်မာနိုင်ငံတွင် ဧရိယာအသေးငယ်ဆုံး ပြည်နယ်ဖြစ်ပြီး မြောက်ဘက်တွင် ရှမ်းပြည်နယ်၊ အရှေ့ဘက်တွင် ထိုင်းနိုင်ငံ၊ တောင်ဘက်နှင့် အနောက်ဘက်တွင် ကရင်ပြည်နယ်တို့နှင့် ထိစပ်နေကာ ဘီလူးချောင်း စီးဆင်းလျက်ရှိသည်။"
+          },
+          {
+            "en": "Loikaw is the capital city, renowned for Taung Kwe Pagoda perched atop broken limestone crags, scenic Seven Lakes (Htee Pwint Kan), and the Lawpita hydroelectric project.",
+            "my": "လွိုင်ကော်မြို့သည် ပြည်နယ်၏ မြို့တော်ဖြစ်ပြီး ထုံးကျောက်တောင်ထွတ်များပေါ်တွင် တည်ထားသော သီရိမင်္ဂလာတောင်ကွဲစေတီ၊ ထီးပွင့်ကန်နှင့် လောပိတရေအားလျှပ်စစ်စက်ရုံတို့ဖြင့် ထင်ရှားသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "350K+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Loikaw",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "7",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/KayahMap.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Kayah State Map",
+          "my": "ကယားပြည်နယ် မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Kayah State Map:",
+          "my": "ကယားပြည်နယ် မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Kayah"
+      },
+      "landmarksSectionTitle": {
+        "en": "Highlights & Cultural Sights",
+        "my": "ထင်ရှားသော နေရာများနှင့် ယဉ်ကျေးမှုအမွေအနှစ်များ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Limestone shrines and scenic wonders in Kayah State.",
+        "my": "ကယားပြည်နယ်အတွင်းရှိ လည်ပတ်စရာနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Taung Kwe Pagoda (Thiri Mingalar)",
+            "my": "သီရိမင်္ဂလာ တောင်ကွဲစေတီ"
+          },
+          "desc": {
+            "en": "Dramatic cluster of stupas built across individual karst limestone pinnacles overlooking Loikaw city.",
+            "my": "လွိုင်ကော်မြို့အလယ်ရှိ ထုံးကျောက်တောင်ထွတ်များပေါ်တွင် တည်ထားသော သမိုင်းဝင် တောင်ကွဲစေတီတော်။"
+          }
+        },
+        {
+          "title": {
+            "en": "Htee Se Kha Waterfall",
+            "my": "ထီးစဲခါး ရေတံခွန်"
+          },
+          "desc": {
+            "en": "Lush tropical multi-tiered waterfall cascading through rainforest on the border between Shan and Kayah.",
+            "my": "ရှမ်း-ကယားနယ်စပ် သဘာဝသစ်တောများကြား စီးဆင်းနေသော သာယာလှပသည့် ရေတံခွန်ကြီး။"
+          }
+        },
+        {
+          "title": {
+            "en": "Kyebogyi & Demoso Markets",
+            "my": "ဒီးမော့ဆို ဈေးနှင့် ရိုးရာရွာများ"
+          },
+          "desc": {
+            "en": "Vibrant traditional 5-day ethnic markets celebrated for traditional rice wine and handcrafted weaving.",
+            "my": "ကယားရိုးရာ ခေါင်ရည်နှင့် လက်မှုအထည်များ ရောင်းဝယ်ရာ စည်ကားသော ဒီးမော့ဆိုဈေး။"
+          }
+        }
+      ]
+    },
+    "magway": {
+      "key": "magway",
+      "name": {
+        "en": "Magway Region",
+        "my": "မကွေးတိုင်းဒေသကြီး"
+      },
+      "url": "https://dpsmap.com/magway/",
+      "meta": {
+        "title": "Magway Map | Magway Region Map, Myanmar — DPS Map",
+        "description": "Magway Region map, Myanmar — oil fields, Mann Shwesettaw, Pakokku, Minbu mud volcanoes and map download.",
+        "keywords": "Magway Map, Magway Region map, Shwesettaw, Minbu mud volcano, Pakokku, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Central Dry Zone Map",
+          "my": "အပူပိုင်းဒေသ မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Magway Region",
+          "my": "မကွေးတိုင်းဒေသကြီး မြေပုံ"
+        },
+        "desc": {
+          "en": "Magway Region lies in central Myanmar along the Ayeyarwaddy River, known as the petroleum capital, dry zone agriculture, and sacred pilgrimage destinations.",
+          "my": "မြန်မာနိုင်ငံအလယ်ပိုင်း ဧရာဝတီမြစ်ဝှမ်းတွင် တည်ရှိပြီး ရေနံမြေလုပ်ငန်းများ၊ ရှားပါးသဘာဝရွှံ့မီးတောင်များနှင့် ရွှေစက်တော်ဘုရားဖူးရာ မကွေးတိုင်းဒေသကြီး မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Magway Region",
+          "my": "မကွေးတိုင်းဒေသကြီး အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Magway Region is bordered by Sagaing Region to the north, Mandalay Region to the east, Bago Region to the south, and Rakhine and Chin States to the west. It is the largest producer of petroleum, natural gas, sesamum, and groundnut in Myanmar.",
+            "my": "မကွေးတိုင်းဒေသကြီးသည် မြောက်ဘက်တွင် စစ်ကိုင်း၊ အရှေ့ဘက်တွင် မန္တလေး၊ တောင်ဘက်တွင် ပဲခူး၊ အနောက်ဘက်တွင် ရခိုင်နှင့် ချင်းပြည်နယ်တို့နှင့် ထိစပ်နေပြီး ရေနံ၊ သဘာဝဓာတ်ငွေ့၊ နှမ်းနှင့် မြေပဲ အဓိကထွက်ရှိရာဒေသ ဖြစ်သည်။"
+          },
+          {
+            "en": "Magway is the capital city housing the sacred Mya Tha Lun Pagoda on the riverbank. Other prominent centers include Pakokku, Minbu (famed for its dragon mud volcano), Yenangyaung, and Chauk.",
+            "my": "မကွေးမြို့သည် တိုင်းဒေသကြီး၏ မြို့တော်ဖြစ်ပြီး မြသလွန်စေတီတော် တည်ရှိကာ မင်းဘူးနဂါးပွက်တောင်၊ ပခုက္ကူ၊ ရေနံချောင်းနှင့် ချောက်မြို့များဖြင့် စည်ကားသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "3.9M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Magway",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "25",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/magway_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Magway Region Map",
+          "my": "မကွေးတိုင်း မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Magway Region Map:",
+          "my": "မကွေးတိုင်းဒေသကြီး မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Magway"
+      },
+      "landmarksSectionTitle": {
+        "en": "Sacred Shrines & Natural Sights",
+        "my": "တန်ခိုးကြီးဘုရားများနှင့် သဘာဝအံ့ဖွယ်များ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Pilgrimage sanctuaries and geologic attractions in Magway.",
+        "my": "မကွေးတိုင်းဒေသကြီးအတွင်းရှိ အထင်ကရနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Mann Shwesettaw Footprints Pagoda",
+            "my": "မန်းရွှေစက်တော် ပါဒစေတီတော်"
+          },
+          "desc": {
+            "en": "Sacred upper and lower Buddha footprints on the Mann Creek celebrated during the annual dry-season festival.",
+            "my": "မန်းချောင်းဘေးတွင် ကိန်းဝပ်တော်မူသော အထက်စက်တော်ရာနှင့် အောက်စက်တော်ရာ ဘုရားဖူးရာဒေသ။"
+          }
+        },
+        {
+          "title": {
+            "en": "Minbu Mud Volcano (Naga Pwet Taung)",
+            "my": "မင်းဘူး နဂါးပွက်တောင်"
+          },
+          "desc": {
+            "en": "Geothermal mud bubbling mounds on top of a scenic hill overlooking the Ayeyarwaddy River plains.",
+            "my": "သဘာဝဓာတ်ငွေ့များကြောင့် အမြဲတစေ ရွှံ့စေးများ ပွက်ပွက်ထနေသည့် ရှားပါး သဘာဝအံ့ဖွယ်နေရာ။"
+          }
+        },
+        {
+          "title": {
+            "en": "Mya Tha Lun Pagoda",
+            "my": "မကွေး မြသလွန်စေတီတော်"
+          },
+          "desc": {
+            "en": "Magnificent golden pagoda situated on the high river bluffs of Magway offering sunset panoramas.",
+            "my": "ဧရာဝတီမြစ်ကမ်းဘေး ကုန်းမြင့်ပေါ်တွင် တည်ထားသော သမိုင်းဝင် မြသလွန်စေတီတော်ကြီး။"
+          }
+        }
+      ]
+    },
+    "mon": {
+      "key": "mon",
+      "name": {
+        "en": "Mon State",
+        "my": "မွန်ပြည်နယ်"
+      },
+      "url": "https://dpsmap.com/mon/",
+      "meta": {
+        "title": "Mon State Map | DPS Map — Precision Cartography",
+        "description": "Explore the complete Mon State map from DPS Map, with regional information, Mawlamyine, Kyaikto, Setse beach and download access.",
+        "keywords": "Mon State Map, Mawlamyine map, Kyaikto, Golden Rock, Setse beach, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Coastal State Map",
+          "my": "ကမ်းရိုးတန်းပြည်နယ် မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Mon State",
+          "my": "မွန်ပြည်နယ် မြေပုံ"
+        },
+        "desc": {
+          "en": "Mon State is located in southeastern Myanmar along the Gulf of Mottama and Andaman Sea, rich in rubber plantations, maritime history, and ancient Mon culture.",
+          "my": "မုတ္တမပင်လယ်ကွေ့နှင့် ကပ္ပလီပင်လယ်ပြင် ကမ်းရိုးတန်းတစ်လျှောက် တည်ရှိပြီး ရာဘာစိုက်ခင်းများ၊ သမိုင်းဝင်ဆိပ်ကမ်းများနှင့် မွန်ယဉ်ကျေးမှု တည်ရှိရာ မွန်ပြည်နယ် မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Mon State",
+          "my": "မွန်ပြည်နယ် အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Mon State borders Bago Region to the north, Kayin State to the east, Tanintharyi Region to the south, and the Andaman Sea to the west. It has 566 km of coastline and connects major national highways and rail lines to Lower Myanmar.",
+            "my": "မွန်ပြည်နယ်သည် မြောက်ဘက်တွင် ပဲခူးတိုင်း၊ အရှေ့ဘက်တွင် ကရင်ပြည်နယ်၊ တောင်ဘက်တွင် တနင်္သာရီတိုင်း၊ အနောက်ဘက်တွင် ကပ္ပလီပင်လယ်တို့နှင့် ထိစပ်နေပြီး ကီလိုမီတာ ၅၆၀ ကျော် ရှည်လျားသော ကမ်းရိုးတန်း ရှိသည်။"
+          },
+          {
+            "en": "Mawlamyine is the state capital and Myanmar's fourth largest city, celebrated for Kyaikthanlan Pagoda, Strand Road, and Thanlwin River bridges. The state is also home to Kyaiktiyo Golden Rock and Setse Beach.",
+            "my": "မော်လမြိုင်မြို့သည် ပြည်နယ်၏ မြို့တော်ဖြစ်ပြီး ကျိုက်သလ္လံစေတီ၊ သံလွင်တံတား၊ ကျိုက်ထီးရိုးဆံတော်ရှင်နှင့် စက်စဲကမ်းခြေတို့ဖြင့် ထင်ရှားကျော်ကြားပါသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "2.0M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Mawlamyine",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "10",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/assets/mon-map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Mon State Map",
+          "my": "မွန်ပြည်နယ် မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Mon State Map:",
+          "my": "မွန်ပြည်နယ် မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Mon"
+      },
+      "landmarksSectionTitle": {
+        "en": "Heritage Ports & Pilgrimage Sites",
+        "my": "သမိုင်းဝင်ဆိပ်ကမ်းများနှင့် အထင်ကရနေရာများ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Famous coastal towns and sacred monuments in Mon State.",
+        "my": "မွန်ပြည်နယ်အတွင်းရှိ လည်ပတ်စရာနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Kyaiktiyo Pagoda (Golden Rock)",
+            "my": "ကျိုက်ထီးရိုး ဆံတော်ရှင် စေတီတော်"
+          },
+          "desc": {
+            "en": "Sacred gold-gilded boulder perched precariously over an 1,100m mountain cliff edge in Kyaikto.",
+            "my": "ကျိုက်ထိုမြို့နယ်ရှိ ပင်လယ်ရေမျက်နှာပြင်ထက် ပေ ၃,၆၀၀ ကျော် တောင်စွန်းပေါ်တွင် တည်ရှိသော ဆံတော်ရှင်ဘုရား။"
+          }
+        },
+        {
+          "title": {
+            "en": "Kyaikthanlan Pagoda & Ridge",
+            "my": "ကျိုက်သလ္လံ စေတီတော်"
+          },
+          "desc": {
+            "en": "Historic 9th-century pagoda standing atop the Mawlamyine ridge with panoramic river and island views.",
+            "my": "မော်လမြိုင်မြို့နှင့် သံလွင်မြစ်ရှုခင်းများကို စီးမိုးကြည့်ရှုနိုင်သော တောင်တန်းပေါ်ရှိ စေတီတော်။"
+          }
+        },
+        {
+          "title": {
+            "en": "Setse Beach & Bilu Island",
+            "my": "စက်စဲကမ်းခြေနှင့် ဘီလူးကျွန်း"
+          },
+          "desc": {
+            "en": "Expansive brown-sand beach and artisan villages known for slate writing tablets, walking sticks, and pipes.",
+            "my": "သဘာဝပင်လယ်ကမ်းခြေနှင့် ရိုးရာလက်မှုလုပ်ငန်းများ ထွန်းကားရာ ဘီလူးကျွန်းဒေသ။"
+          }
+        }
+      ]
+    },
+    "naypyitaw": {
+      "key": "naypyitaw",
+      "name": {
+        "en": "Naypyitaw Union Territory",
+        "my": "နေပြည်တော် ပြည်ထောင်စုနယ်မြေ"
+      },
+      "url": "https://dpsmap.com/naypyitaw/",
+      "meta": {
+        "title": "Naypyitaw Map | Naypyitaw Union Territory Map, Myanmar — DPS Map",
+        "description": "Naypyitaw map, Myanmar. Detailed maps, 8 townships, Uppatasanti Pagoda, Parliament Hluttaw and geographic data from DPS Map.",
+        "keywords": "Naypyitaw Map, Nay Pyi Taw map, Uppatasanti, Hluttaw, Capital of Myanmar, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Capital Territory Map",
+          "my": "ပြည်ထောင်စုမြို့တော် မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Naypyitaw",
+          "my": "နေပြည်တော် ပြည်ထောင်စုနယ်မြေ မြေပုံ"
+        },
+        "desc": {
+          "en": "Naypyitaw is the capital city and union territory of Myanmar, featuring modern planned highways, government ministries, embassies, landmark pagodas, and convention facilities.",
+          "my": "မြန်မာနိုင်ငံ၏ မြို့တော်ဖြစ်ပြီး စနစ်တကျစီမံထားသော လမ်းမကြီးများ၊ အစိုးရဝန်ကြီးဌာနများ၊ လွှတ်တော်နှင့် ဥပ္ပါတသန္တိစေတီတော် တည်ရှိရာ နေပြည်တော် မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Naypyitaw",
+          "my": "နေပြည်တော် အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Naypyitaw was established as the administrative capital of Myanmar in 2005. It occupies a central geographical position between the Bago Yoma and Shan Hills, connected directly to Yangon and Mandalay via the 8-lane expressway.",
+            "my": "နေပြည်တော်ကို ၂၀၀၅ ခုနှစ်တွင် မြန်မာနိုင်ငံ၏ အုပ်ချုပ်ရေးမြို့တော်အဖြစ် စတင်တည်ထောင်ခဲ့ပြီး ပဲခူးရိုးမနှင့် ရှမ်းကုန်းပြင်မြင့်ကြား အချက်အချာနေရာတွင် တည်ရှိကာ ရန်ကုန်-မန္တလေး အမြန်လမ်းမကြီးဖြင့် ချိတ်ဆက်ထားသည်။"
+          },
+          {
+            "en": "The Union Territory is organized into 8 townships across 2 districts (Zeyathiri and Ottara). It features landmark sights such as Uppatasanti Pagoda, the National Parliament (Hluttaw), National Landmark Garden, and Safari Park.",
+            "my": "နေပြည်တော်တွင် ခရိုင် ၂ ခုနှင့် မြို့နယ် ၈ ခု ပါဝင်ပြီး ဥပ္ပါတသန္တိစေတီတော်၊ လွှတ်တော်အဆောက်အအုံများ၊ အမျိုးသားအထိမ်းအမှတ်ဥယျာဉ်နှင့် တိရစ္ဆာန်ဥယျာဉ်များဖြင့် သာယာလှပပါသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "1.1M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Capital",
+            "label": {
+              "en": "National Territory",
+              "my": "ပြည်ထောင်စုမြို့တော်"
+            }
+          },
+          {
+            "value": "8",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/Naypyitaw.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Naypyitaw Territory Map",
+          "my": "နေပြည်တော် မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Naypyitaw Map:",
+          "my": "နေပြည်တော် မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/map-download/new/index.html?value=Naypyitaw"
+      },
+      "landmarksSectionTitle": {
+        "en": "Civic Landmarks & Attractions",
+        "my": "အထင်ကရ အဆောက်အအုံများနှင့် နေရာများ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Major monuments, parks and civic landmarks in Naypyitaw.",
+        "my": "နေပြည်တော်ရှိ အဓိကလည်ပတ်စရာနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Uppatasanti Pagoda (Peace Pagoda)",
+            "my": "ဥပ္ပါတသန္တိ စေတီတော်"
+          },
+          "desc": {
+            "en": "Prominent 99-meter golden pagoda modeled on Yangon's Shwedagon with a hollow interior housing Buddha tooth relics.",
+            "my": "ရန်ကုန်ရွှေတိဂုံပုံစံတူ တည်ထားပြီး အတွင်းလိုဏ်ဂူတွင် ဗုဒ္ဓဓာတ်တော်များ ကိန်းဝပ်တော်မူသော ဉာဏ်တော် ၃၂၅ ပေရှိ စေတီတော်။"
+          }
+        },
+        {
+          "title": {
+            "en": "Hluttaw (National Parliament)",
+            "my": "ပြည်ထောင်စုလွှတ်တော် အဆောက်အအုံ"
+          },
+          "desc": {
+            "en": "Monumental 31-building parliament complex fronted by a 20-lane ceremonial highway.",
+            "my": "လမ်းမကြီး ၂၀ လမ်းသွားရှေ့တွင် တည်ရှိသော ခမ်းနားထည်ဝါသည့် လွှတ်တော်အဆောက်အအုံ ၃၁ လုံး။"
+          }
+        },
+        {
+          "title": {
+            "en": "National Landmark Garden",
+            "my": "အမျိုးသားအထိမ်းအမှတ် ဥယျာဉ်"
+          },
+          "desc": {
+            "en": "400-acre theme park featuring scaled replicas of all major historical landmarks and states of Myanmar.",
+            "my": "မြန်မာနိုင်ငံရှိ ပြည်နယ်/တိုင်းဒေသကြီးများ၏ အထင်ကရနေရာများကို ပုံစံတူ စုစည်းပြသထားသော ဧက ၄၀၀ ဥယျာဉ်ကြီး။"
+          }
+        }
+      ]
+    },
+    "sagaing": {
+      "key": "sagaing",
+      "name": {
+        "en": "Sagaing Region",
+        "my": "စစ်ကိုင်းတိုင်းဒေသကြီး"
+      },
+      "url": "https://dpsmap.com/sagaing/",
+      "meta": {
+        "title": "Sagaing Map | Sagaing Region Map, Myanmar — DPS Map",
+        "description": "Sagaing Region map, Myanmar. Detailed maps, 37 townships, Sagaing Hills monasteries, Monywa, Chindwin River and download access.",
+        "keywords": "Sagaing Map, Sagaing Region map, Sagaing Hills, Monywa, Chindwin River, Mingun, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Northwestern Region Map",
+          "my": "အနောက်မြောက်ဒေသ မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Sagaing Region",
+          "my": "စစ်ကိုင်းတိုင်းဒေသကြီး မြေပုံ"
+        },
+        "desc": {
+          "en": "Sagaing Region is the second largest region in Myanmar, spanning the Chindwin and Ayeyarwaddy river valleys, celebrated for meditation hills, copper mines, and ancient heritage.",
+          "my": "ချင်းတွင်းနှင့် ဧရာဝတီမြစ်ဝှမ်းတစ်လျှောက် တည်ရှိပြီး သာသနာ့နယ်မြေ စစ်ကိုင်းတောင်ရိုး၊ မုံရွာနှင့် သမိုင်းဝင် ရှေးဟောင်းနေရာများ တည်ရှိရာ စစ်ကိုင်းတိုင်းဒေသကြီး မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Sagaing Region",
+          "my": "စစ်ကိုင်းတိုင်းဒေသကြီး အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Sagaing Region borders India (Nagaland and Manipur) and Kachin State to the north, Shan State to the east, Mandalay and Magway to the south, and Chin State to the west. It contains the fertile Chindwin basin and rich mineral reserves.",
+            "my": "စစ်ကိုင်းတိုင်းဒေသကြီးသည် မြောက်ဘက်တွင် အိန္ဒိယနိုင်ငံနှင့် ကချင်ပြည်နယ်၊ အရှေ့ဘက်တွင် ရှမ်းပြည်နယ်၊ တောင်ဘက်တွင် မန္တလေးနှင့် မကွေး၊ အနောက်ဘက်တွင် ချင်းပြည်နယ်တို့နှင့် ထိစပ်နေပြီး မြန်မာနိုင်ငံ၏ ဒုတိယအကြီးဆုံး တိုင်းဒေသကြီး ဖြစ်သည်။"
+          },
+          {
+            "en": "Sagaing city is Myanmar's monastic spiritual capital with over 600 monasteries and nunneries along Sagaing Hills. Other economic and heritage hubs include Monywa (famed for Thanboddhay Pagoda), Shwebo, and Mingun.",
+            "my": "စစ်ကိုင်းမြို့သည် စစ်ကိုင်းတောင်ရိုးရှိ ကျောင်းတိုက်ပေါင်း ၆၀၀ ကျော်နှင့် ဗုဒ္ဓဘာသာ သာသနာထွန်းကားရာ မြို့တော်ဖြစ်ပြီး မုံရွာသမ္ဗုဒ္ဓေ၊ ရွှေဘိုနှင့် မင်းကွန်းဒေသတို့ တည်ရှိပါသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "5.3M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Sagaing",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "37",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/sagaing_map.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Sagaing Region Map",
+          "my": "စစ်ကိုင်းတိုင်း မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Sagaing Region Map:",
+          "my": "စစ်ကိုင်းတိုင်းဒေသကြီး မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Sagaing"
+      },
+      "landmarksSectionTitle": {
+        "en": "Spiritual Hills & Historical Wonders",
+        "my": "သာသနာ့နယ်မြေများနှင့် ရှေးဟောင်းအမွေအနှစ်များ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Monastic sanctuaries and massive monuments across Sagaing.",
+        "my": "စစ်ကိုင်းတိုင်းဒေသကြီးအတွင်းရှိ အထင်ကရနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Sagaing Hills & Sun U Ponnya Shin",
+            "my": "စစ်ကိုင်းတောင်ရိုးနှင့် ဆွမ်းဦးပုညရှင်"
+          },
+          "desc": {
+            "en": "Sacred meditation ridge dotted with hundreds of white and golden stupas overlooking the Ayeyarwaddy River.",
+            "my": "ဧရာဝတီမြစ်ကမ်းတစ်လျှောက် စေတီပုထိုးပေါင်း ရာချီတည်ရှိသော သာသနာ့ဗဟိုချက် စစ်ကိုင်းတောင်ရိုး။"
+          }
+        },
+        {
+          "title": {
+            "en": "Mingun Bell & Pahtodawgyi",
+            "my": "မင်းကွန်း ခေါင်းလောင်းတော်ကြီးနှင့် ပုထိုးတော်ကြီး"
+          },
+          "desc": {
+            "en": "World's second largest ringing bell (90 tons) and the monumental unfinished brick stupa of King Bodawpaya.",
+            "my": "ကမ္ဘာ့အကြီးဆုံး အသံမြည် မင်းကွန်းခေါင်းလောင်းတော်ကြီး (တန် ၉၀) နှင့် မင်းကွန်းပုထိုးတော်ကြီး။"
+          }
+        },
+        {
+          "title": {
+            "en": "Monywa Thanboddhay & Bodhi Tataung",
+            "my": "မုံရွာ သမ္ဗုဒ္ဓေနှင့် ဗောဓိတစ်ထောင်"
+          },
+          "desc": {
+            "en": "Vibrant temple complex with over 580,000 Buddha images and the world's second tallest standing Buddha statue (116m).",
+            "my": "ဗုဒ္ဓရုပ်ပွားတော် ၅ သိန်း ၈ သောင်းကျော်နှင့် ဉာဏ်တော် ၃၈၁ ပေရှိ မတ်ရပ်ရုပ်ပွားတော်ကြီး တည်ရှိရာဒေသ။"
+          }
+        }
+      ]
+    },
+    "shan": {
+      "key": "shan",
+      "name": {
+        "en": "Shan State",
+        "my": "ရှမ်းပြည်နယ်"
+      },
+      "url": "https://dpsmap.com/shan/",
+      "meta": {
+        "title": "Shan Map | Shan State Map, Myanmar — DPS Map",
+        "description": "Shan State map, Myanmar. Detailed maps, 55 townships, Taunggyi, Inle Lake, Lashio, Kengtung, border trade and map download.",
+        "keywords": "Shan Map, Shan State map, Taunggyi, Inle Lake, Lashio, Kengtung, Muse, DPS Map"
+      },
+      "hero": {
+        "eyebrow": {
+          "en": "Highland State Map",
+          "my": "ရှမ်းကုန်းပြင်မြင့် မြေပုံ"
+        },
+        "title": {
+          "en": "The Map of Shan State",
+          "my": "ရှမ်းပြည်နယ် မြေပုံ"
+        },
+        "desc": {
+          "en": "Shan State is the largest state in Myanmar by area, covering almost a quarter of the country, renowned for its cool climate, diverse ethnic peoples, agricultural valleys, and highland lakes.",
+          "my": "မြန်မာနိုင်ငံ၏ ဧရိယာအကျယ်ဝန်းဆုံး ပြည်နယ်ဖြစ်ပြီး ရှမ်းကုန်းပြင်မြင့်၊ သာယာသော ရာသီဥတု၊ အင်းလေးကန်နှင့် အရေးပါသော နယ်စပ်ကုန်သွယ်ရေးမြို့များ တည်ရှိရာ ရှမ်းပြည်နယ် မြေပုံ။"
+        }
+      },
+      "about": {
+        "title": {
+          "en": "About Shan State",
+          "my": "ရှမ်းပြည်နယ် အကြောင်း"
+        },
+        "paragraphs": [
+          {
+            "en": "Shan State borders China to the north, Laos to the east, and Thailand to the south. It is divided administratively into South, North, and East Shan State, spanning 55 townships and several self-administered zones (Wa, Pa'O, Danu, Palaung, Kokang).",
+            "my": "ရှမ်းပြည်နယ်သည် မြောက်ဘက်တွင် တရုတ်၊ အရှေ့ဘက်တွင် လာအို၊ တောင်ဘက်တွင် ထိုင်းနိုင်ငံတို့နှင့် ထိစပ်နေပြီး ရှမ်းတောင်၊ ရှမ်းမြောက်၊ ရှမ်းအရှေ့အဖြစ် ဖွဲ့စည်းထားကာ မြို့နယ်ပေါင်း ၅၅ ခု ပါဝင်သည်။"
+          },
+          {
+            "en": "Taunggyi is the state capital celebrated for the Tazaungdaing Balloon Festival. The state also encompasses global tourist destinations like Inle Lake, Kalaw, Pindaya Caves, and Kengtung.",
+            "my": "တောင်ကြီးမြို့သည် ပြည်နယ်၏ မြို့တော်ဖြစ်ပြီး အင်းလေးကန်၊ ကလောတောင်ပေါ်မြို့၊ ပင်းတယလိုဏ်ဂူနှင့် ကျိုင်းတုံမြို့ စသည့် ကမ္ဘာကျော် ခရီးသွားဆွဲဆောင်မှုများ တည်ရှိသည်။"
+          }
+        ],
+        "stats": [
+          {
+            "value": "6.0M+",
+            "label": {
+              "en": "Population",
+              "my": "လူဦးရေ"
+            }
+          },
+          {
+            "value": "Taunggyi",
+            "label": {
+              "en": "Capital City",
+              "my": "မြို့တော်"
+            }
+          },
+          {
+            "value": "55",
+            "label": {
+              "en": "Townships",
+              "my": "မြို့နယ်များ"
+            }
+          }
+        ]
+      },
+      "download": {
+        "image": "https://dpsmap.com/downloadmap/images/ShanMap.jpg",
+        "fallbackImage": "/assets/hero-map-BQqU1087.jpg",
+        "title": {
+          "en": "Shan State Map",
+          "my": "ရှမ်းပြည်နယ် မြေပုံ"
+        },
+        "intro": {
+          "en": "To download the full and complete Shan State Map:",
+          "my": "ရှမ်းပြည်နယ် မြေပုံ အပြည့်အစုံကို ဒေါင်းလုဒ်ရယူရန်:"
+        },
+        "steps": [
+          {
+            "en": "Press Download below.",
+            "my": "Download ခလုတ်ကို နှိပ်ပါ။"
+          },
+          {
+            "en": "Complete the form and press submit.",
+            "my": "အချက်အလက်ကို ဖြည့်စွက်ပြီး submit နှိပ်ပါ။"
+          },
+          {
+            "en": "You will receive the download link via email.",
+            "my": "သင့်အီးမေးလ်သို့ တိုက်ရိုက်ဒေါင်းလုဒ်လင့်ခ် ရရှိပါမည်။"
+          }
+        ],
+        "price": "25,000 MMK",
+        "downloadUrl": "https://dpsmap.com/pages/map-download/?value=Shan"
+      },
+      "landmarksSectionTitle": {
+        "en": "Highland Attractions & Cities",
+        "my": "ကုန်းပြင်မြင့် အထင်ကရနေရာများနှင့် မြို့များ"
+      },
+      "landmarksSectionIntro": {
+        "en": "Highland lakes, caves and cultural hubs across Shan State.",
+        "my": "ရှမ်းပြည်နယ်အတွင်းရှိ လည်ပတ်စရာနေရာများ။"
+      },
+      "landmarks": [
+        {
+          "title": {
+            "en": "Inle Lake & Floating Villages",
+            "my": "အင်းလေးကန်နှင့် ရေပေါ်ရွာများ"
+          },
+          "desc": {
+            "en": "Picturesque 900m highland lake known for leg-rowing Intha fishermen, floating tomato gardens, and stilt lodges.",
+            "my": "ခြေထောက်ဖြင့် လှေလှော်ခတ်သော အင်းသူအင်းသားများနှင့် ရေပေါ်စိုက်ခင်းများရှိသည့် သဘာဝအင်းလေးကန်။"
+          }
+        },
+        {
+          "title": {
+            "en": "Pindaya Shwe U Min Limestone Caves",
+            "my": "ပင်းတယ ရွှေဥမင် သဘာဝလိုဏ်ဂူ"
+          },
+          "desc": {
+            "en": "Sacred cave complex winding deep into limestone ridge housing over 8,000 historic Buddha statues.",
+            "my": "ထုံးကျောက်တောင်အတွင်း ဗုဒ္ဓရုပ်ပွားတော်ပေါင်း ၈,၀၀၀ ကျော် ကိန်းဝပ်ရာ သမိုင်းဝင် ရွှေဥမင်လိုဏ်ဂူ။"
+          }
+        },
+        {
+          "title": {
+            "en": "Kalaw Hill Station Trekking",
+            "my": "ကလော တောင်ပေါ်စခန်းမြို့"
+          },
+          "desc": {
+            "en": "Colonial-era pine mountain town famous for scenic multi-day hiking trails to Inle Lake.",
+            "my": "ထင်းရှူးတောများနှင့် သာယာအေးချမ်းသည့် ရာသီဥတုရှိသော တောင်တက်ခရီးသွားမြို့တော်။"
+          }
+        }
+      ]
+    }
+  },
+  "regionalPool": [
+    {
+      "name": {
+        "en": "Yangon Map",
+        "my": "ရန်ကုန်မြေပုံ"
+      },
+      "url": "https://dpsmap.com/yangon/",
+      "tag": {
+        "en": "Commercial Capital",
+        "my": "စီးပွားရေးမြို့တော်"
+      }
+    },
+    {
+      "name": {
+        "en": "Mandalay Map",
+        "my": "မန္တလေးမြေပုံ"
+      },
+      "url": "https://dpsmap.com/mandalay/",
+      "tag": {
+        "en": "Cultural Capital",
+        "my": "ယဉ်ကျေးမှုမြို့တော်"
+      }
+    },
+    {
+      "name": {
+        "en": "Bago Map",
+        "my": "ပဲခူးမြေပုံ"
+      },
+      "url": "https://dpsmap.com/bago/",
+      "tag": {
+        "en": "Hanthawaddy Heritage",
+        "my": "ဟံသာဝတီမင်းနေပြည်"
+      }
+    },
+    {
+      "name": {
+        "en": "Ayeyarwaddy Map",
+        "my": "ဧရာဝတီမြေပုံ"
+      },
+      "url": "https://dpsmap.com/ayeyarwaddy/",
+      "tag": {
+        "en": "Delta Region",
+        "my": "မြစ်ဝကျွန်းပေါ်"
+      }
+    },
+    {
+      "name": {
+        "en": "Shan Map",
+        "my": "ရှမ်းမြေပုံ"
+      },
+      "url": "https://dpsmap.com/shan/",
+      "tag": {
+        "en": "Highland State",
+        "my": "ရှမ်းကုန်းပြင်မြင့်"
+      }
+    },
+    {
+      "name": {
+        "en": "Sagaing Map",
+        "my": "စစ်ကိုင်းမြေပုံ"
+      },
+      "url": "https://dpsmap.com/sagaing/",
+      "tag": {
+        "en": "Monastic Hills",
+        "my": "စစ်ကိုင်းတောင်ရိုး"
+      }
+    },
+    {
+      "name": {
+        "en": "Magway Map",
+        "my": "မကွေးမြေပုံ"
+      },
+      "url": "https://dpsmap.com/magway/",
+      "tag": {
+        "en": "Petroleum Land",
+        "my": "ရေနံမြေဒေသ"
+      }
+    },
+    {
+      "name": {
+        "en": "Mon Map",
+        "my": "မွန်မြေပုံ"
+      },
+      "url": "https://dpsmap.com/mon/",
+      "tag": {
+        "en": "Coastal State",
+        "my": "ကမ်းရိုးတန်းပြည်နယ်"
+      }
+    },
+    {
+      "name": {
+        "en": "Naypyitaw Map",
+        "my": "နေပြည်တော်မြေပုံ"
+      },
+      "url": "https://dpsmap.com/naypyitaw/",
+      "tag": {
+        "en": "Union Territory",
+        "my": "ပြည်ထောင်စုနယ်မြေ"
+      }
+    },
+    {
+      "name": {
+        "en": "Kachin Map",
+        "my": "ကချင်မြေပုံ"
+      },
+      "url": "https://dpsmap.com/kachin/",
+      "tag": {
+        "en": "Alpine North",
+        "my": "မြောက်ဖျားနှင်းတောင်"
+      }
+    },
+    {
+      "name": {
+        "en": "Kayah Map",
+        "my": "ကယားမြေပုံ"
+      },
+      "url": "https://dpsmap.com/kayah/",
+      "tag": {
+        "en": "Lawpita Basin",
+        "my": "လောပိတဒေသ"
+      }
+    },
+    {
+      "name": {
+        "en": "Chin Map",
+        "my": "ချင်းမြေပုံ"
+      },
+      "url": "https://dpsmap.com/chin/",
+      "tag": {
+        "en": "Mountain Highlands",
+        "my": "တောင်တန်းဒေသ"
+      }
+    },
+    {
+      "name": {
+        "en": "Rakhine Map",
+        "my": "ရခိုင်မြေပုံ"
+      },
+      "url": "https://dpsmap.com/rakhine/",
+      "tag": {
+        "en": "Bay of Bengal Coast",
+        "my": "ရခိုင်ကမ်းရိုးတန်း"
+      }
+    },
+    {
+      "name": {
+        "en": "Administrative Boundaries",
+        "my": "အုပ်ချုပ်ရေးနယ်နိမိတ်"
+      },
+      "url": "https://dpsmap.com/administrative-boundaries/",
+      "tag": {
+        "en": "National GIS",
+        "my": "နိုင်ငံလုံးဆိုင်ရာ GIS"
+      }
+    }
+  ]
+}
